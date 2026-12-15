@@ -278,13 +278,6 @@
    "from": "scripts/facts.py",
    "inferred": true,
    "rel": "reads",
-   "to": "resume/index.html"
-  },
-  {
-   "basis": "STATIC_REF",
-   "from": "scripts/facts.py",
-   "inferred": true,
-   "rel": "reads",
    "to": "try/index.html"
   },
   {
@@ -7374,5 +7367,5 @@
   }
  ],
  "schema": "repo-graph v0.1",
- "stable_digest": "e1b4fbc2f22155d71bd22ba9df75b7408084a3aca016939739553ef844e6f74a"
+ "stable_digest": "13a316281953c7b4da7b8fb5dca10955b30ecf9b2653c3965e19389605037c81"
 }
