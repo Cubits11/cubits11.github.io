@@ -1,8 +1,7 @@
 # cubits11.github.io
 
-Personal site of **Pranav Bhave** — AI Assurance · Security Engineering ·
-Evidence Systems; cloud security,
-claim governance. Live at [cubits11.github.io](https://cubits11.github.io/).
+Personal site of **Pranav Bhave** — measuring what AI guardrail stacks miss
+together · AI evaluation & security research · Penn State CS '26. Live at [cubits11.github.io](https://cubits11.github.io/).
 
 ## Try it first
 

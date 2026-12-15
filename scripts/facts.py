@@ -192,7 +192,9 @@ REQUIRED_BINDINGS: dict[str, set[str]] = {
         "MC-001.N", "MC-001.M1", "MC-001.M2", "MC-001.M3", "MC-001.K"},
     "ledger/index.html": {"MC-001.N", "MC-001.M1", "MC-001.K"},
     "observatory/index.html": {"MC-001.N", "MC-001.M1", "MC-001.K"},
-    "resume/index.html": {"MC-001.N", "MC-001.M1", "MC-001.K"},
+    # resume/index.html left this list by owner decision 2026-12-15: the
+    # résumé was replaced with the owner's own one-page version, which states
+    # no census counts. Re-add it if census numbers return to that page.
     "index.html": {"MC-001.N", "MC-001.K", "MC-001.M3"},
     "answers/why-guardrail-miss-rates-do-not-multiply/index.html": {
         "MC-001.N", "MC-001.K", "MC-001.M3"},

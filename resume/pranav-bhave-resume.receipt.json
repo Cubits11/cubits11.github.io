@@ -1,8 +1,8 @@
 {
   "artifact": "resume/pranav-bhave-resume.pdf",
-  "artifact_bytes": 182854,
-  "artifact_sha256": "baf688a77bfa9c7d9e0e7c44413f424d2499957bb0a5cc6c01cc713a6f2d3fcc",
-  "built_at_utc": "2026-10-17T14:12:43Z",
+  "artifact_bytes": 146733,
+  "artifact_sha256": "6fc5c254a0cfe08ecb9a20e27e9bee299a49976b517903f2a808b7a3169d244d",
+  "built_at_utc": "2026-12-15T01:00:21Z",
   "claim": "This PDF is a print of resume/index.html at the source digests above. It asserts nothing the page does not.",
   "print_flags": [
     "--headless",
@@ -10,10 +10,10 @@
     "--force-prefers-reduced-motion",
     "--virtual-time-budget=10000"
   ],
-  "renderer": "Google Chrome 155.0.8059.82",
+  "renderer": "Google Chrome for Testing 158.0.8127.88",
   "sources": {
     "assets/site.css": "3fa7eec04ac845fb83c3f3994e7d6070cf0d1b94a07cca9a9ecb524b0e45213e",
     "assets/site.js": "1083834b07b4b3cb3c5013bb31a4aadcc332ab04f4ca18dc62d9a26baabe3b3a",
-    "resume/index.html": "fe8012c22026c6dff2c7ea0653763647da5ce06d3b9712a342c358cf610c61a2"
+    "resume/index.html": "f47b09976bd92891ebc0b2d29a6905a6e18b3ffd4eea797fb0b4f6d22321a2ba"
   }
 }
