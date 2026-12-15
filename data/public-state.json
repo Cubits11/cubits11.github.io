@@ -26,22 +26,6 @@
       "kind": "publication-promise"
     },
     {
-      "id": "REL-001",
-      "title": "REL-001 evidence review",
-      "due": "2026-11-16",
-      "source": "/claims/rel-001/",
-      "kind": "claim-review",
-      "evidential_status": "untested"
-    },
-    {
-      "id": "AF-001",
-      "title": "AF-001 evidence review",
-      "due": "2026-11-26",
-      "source": "/claims/af-001/",
-      "kind": "claim-review",
-      "evidential_status": "supported_within_scope"
-    },
-    {
       "id": "CC-001",
       "title": "CC-001 evidence review",
       "due": "2026-12-22",
@@ -178,6 +162,14 @@
       "evidential_status": "contradicted"
     },
     {
+      "id": "REL-001",
+      "title": "REL-001 evidence review",
+      "due": "2027-01-14",
+      "source": "/claims/rel-001/",
+      "kind": "claim-review",
+      "evidential_status": "untested"
+    },
+    {
       "id": "E9-001",
       "title": "E9-001 evidence review",
       "due": "2027-02-14",
@@ -190,6 +182,14 @@
       "title": "GV-001 evidence review",
       "due": "2027-02-21",
       "source": "/claims/gv-001/",
+      "kind": "claim-review",
+      "evidential_status": "supported_within_scope"
+    },
+    {
+      "id": "AF-001",
+      "title": "AF-001 evidence review",
+      "due": "2027-03-15",
+      "source": "/claims/af-001/",
       "kind": "claim-review",
       "evidential_status": "supported_within_scope"
     },

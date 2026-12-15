@@ -2,7 +2,7 @@
  "_generated_by": "scripts/films/bind_facts.py — DO NOT EDIT; regenerate and re-inspect the films",
  "_inputs": {
   "census.yaml": "e392c61048ed6b15291661f68cc83d368713dd7bd67e1572beb598a41e828542",
-  "claims.yaml": "8aba71177f5dfa3628e27e6e865934fd37a60f6cda31d45641a8e3e07c9243f3"
+  "claims.yaml": "97cb2f684b29a9d8d3cd3afcc588dde4d60a1d0e618b8b3792bee884550968f7"
  },
  "_kinds": [
   "OBSERVED",
@@ -1145,10 +1145,10 @@
     {
      "evidential_status": "untested",
      "id": "REL-001",
-     "last_reviewed": "2026-10-17",
+     "last_reviewed": "2026-12-15",
      "maturity": "experimental",
      "provenance": "owner_attested",
-     "review_due": "2026-11-16",
+     "review_due": "2027-01-14",
      "review_window_days": 30
     },
     {
@@ -1190,10 +1190,10 @@
     {
      "evidential_status": "supported_within_scope",
      "id": "AF-001",
-     "last_reviewed": "2026-08-28",
+     "last_reviewed": "2026-12-15",
      "maturity": "experimental",
      "provenance": "machine_generated_owner_executed",
-     "review_due": "2026-11-26",
+     "review_due": "2027-03-15",
      "review_window_days": 90
     },
     {
@@ -1291,7 +1291,7 @@
   "REGISTRY.last_owner_review": {
    "kind": "REGISTRY",
    "source": "claims.yaml:last_owner_review",
-   "value": "2026-11-02"
+   "value": "2026-12-15"
   },
   "REGISTRY.version": {
    "kind": "REGISTRY",

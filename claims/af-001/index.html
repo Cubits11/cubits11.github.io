@@ -7,11 +7,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AF-001 · AI Fluency Index prevalences for 11 of 24 behaviours</title>
-<meta name="description" content="AF-001: AI Fluency Index prevalences for 11 of 24 behaviours. NARROW if the report states an artifact share or comparison group under which the relative…">
+<meta name="description" content="AF-001: AI Fluency Index prevalences for 11 of 24 behaviours. NARROW if a published figure differs from the transcription; or the closed-form bound disagrees…">
 <link rel="canonical" href="https://cubits11.github.io/claims/af-001/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="AF-001 · AI Fluency Index prevalences for 11 of 24 behaviours">
-<meta property="og:description" content="AF-001: AI Fluency Index prevalences for 11 of 24 behaviours. NARROW if the report states an artifact share or comparison group under which the relative…">
+<meta property="og:description" content="AF-001: AI Fluency Index prevalences for 11 of 24 behaviours. NARROW if a published figure differs from the transcription; or the closed-form bound disagrees…">
 <meta property="og:url" content="https://cubits11.github.io/claims/af-001/">
 <meta property="og:image" content="https://cubits11.github.io/assets/img/og.jpg">
 <meta property="og:image:alt" content="Pranav Bhave, AI Assurance · Security Engineering · Evidence Systems — measuring what guardrail stacks miss together">
@@ -92,8 +92,8 @@
   "@id": "https://cubits11.github.io/claims/af-001/#claim",
   "identifier": "AF-001",
   "name": "AI Fluency Index prevalences for 11 of 24 behaviours",
-  "description": "AF-001: AI Fluency Index prevalences for 11 of 24 behaviours. NARROW if the report states an artifact share or comparison group under which the relative…",
-  "text": "Anthropic's AI Fluency Index reports overall prevalences for the 11 of its framework's 24 behaviours that are directly observable in conversations, and percentage-point differences for conversations that produced an artifact, but not the artifact share and not which comparison group the differences are against. Those published numbers therefore do not identify the subgroup rates — but they do bound them. Under every feasible artifact share and under either reading of the comparison, fact-checking is between 30% and 43% less prevalent in artifact conversations, a far larger effect than the stated 3.7 percentage points suggests on a base rate of 8.7%. The three behaviours that rise in artifact conversations are Description behaviours; the three that fall are Discernment behaviours.",
+  "description": "AF-001: AI Fluency Index prevalences for 11 of 24 behaviours. NARROW if a published figure differs from the transcription; or the closed-form bound disagrees…",
+  "text": "Anthropic's AI Fluency Index reports overall prevalences for the 11 of its framework's 24 behaviours that are directly observable in conversations, and percentage-point differences for conversations that produced an artifact, but not the artifact share and not which comparison group the differences are against. Those published numbers therefore do not identify the subgroup rates — but they do bound them. The three behaviours that rise in artifact conversations are Description behaviours; the three that fall are Discernment behaviours.",
   "url": "https://cubits11.github.io/claims/af-001/",
   "author": {
     "@type": "Person",
@@ -112,9 +112,9 @@
     "name": "Cubits11 claim registry",
     "url": "https://cubits11.github.io/ledger/"
   },
-  "dateModified": "2026-08-28",
-  "fw:scopeStatement": "Arithmetic on the figures published in the Index summary, nothing more. A pooled rate is a mixture of its subgroups, so a stated overall rate and a stated between-group difference bound each subgroup rate and their ratio; scripts/mixture_bounds.py computes those bounds in closed form and cross-checks them against a sweep. This is a re-expression of published numbers on a relative scale, not a re-analysis of the underlying conversations, to which this record has no access. It inherits every limitation the report declares: the findings are correlational, and the report states that users may perform fluency behaviours mentally without expressing them conversationally — so a fall in transcript-visible checking cannot be separated from checking that moved off-platform, which is where checking an artifact ordinarily goes. The measured evaluation gap is confounded with a measurement gap and these numbers cannot separate them. The framework is CC BY-NC-SA 4.0, copyright 2025 Rick Dakan, Joseph Feller, and Anthropic PBC; it is cited and analysed here, never redistributed or productised.",
-  "fw:falsifier": "The report states an artifact share or comparison group under which the relative reduction falls outside [30%, 43%]; or a published figure differs from the transcription; or the closed-form bound disagrees with a direct sweep over feasible shares.",
+  "dateModified": "2026-12-15",
+  "fw:scopeStatement": "Arithmetic on the figures as transcribed from the Index summary on 2026-08-28 into scripts/mixture_bounds.py, nothing more; it does not assert that the live summary still prints those figures. A pooled rate is a mixture of its subgroups, so a stated overall rate and a stated between-group difference bound each subgroup rate and their ratio; scripts/mixture_bounds.py computes those bounds in closed form and cross-checks them against a sweep. This is a re-expression of published numbers on a relative scale, not a re-analysis of the underlying conversations, to which this record has no access. It inherits every limitation the report declares: the findings are correlational, and the report states that users may perform fluency behaviours mentally without expressing them conversationally — so a fall in transcript-visible checking cannot be separated from checking that moved off-platform, which is where checking an artifact ordinarily goes. The measured evaluation gap is confounded with a measurement gap and these numbers cannot separate them. The framework is CC BY-NC-SA 4.0, copyright 2025 Rick Dakan, Joseph Feller, and Anthropic PBC; it is cited and analysed here, never redistributed or productised.",
+  "fw:falsifier": "A published figure differs from the transcription; or the closed-form bound disagrees with a direct sweep over feasible shares; or a feasible artifact share is shown under which the published overall rate and difference do not bound the subgroup rates.",
   "fw:consequence": "NARROW",
   "fw:forbiddenRescue": [
     "do not widen the stated interval after the fact to accommodate a figure that falls outside it",
@@ -126,11 +126,12 @@
     "not a criticism of the Index; the observability boundary and the correlational limits are the report's own declared statements",
     "not a claim about any individual's competence, and not a measure of anyone's diligence",
     "not evidence that artifact production causes less checking — the published marginals cannot separate a behaviour change from a measurement change",
-    "no access to the underlying conversations; this is arithmetic on a published summary"
+    "no access to the underlying conversations; this is arithmetic on a published summary",
+    "no numeric interval for the relative reduction in fact-checking is asserted; scripts/mixture_bounds.py prints one as arithmetic output, not as a registered claim"
   ],
-  "fw:lastReviewed": "2026-08-28",
+  "fw:lastReviewed": "2026-12-15",
   "fw:reviewWindow": "P90D",
-  "fw:warrantExpires": "2026-11-26",
+  "fw:warrantExpires": "2027-03-15",
   "fw:evidentialStatus": "supported_within_scope",
   "fw:supportUrl": {
     "@id": "https://academy.claude.com/tutorials/the-ai-fluency-index"
@@ -245,23 +246,23 @@ footer{border-top:1px solid var(--line);margin-top:3.5rem;padding:2rem 0 3rem;co
 </div>
 <header class="page">
   <div class="container">
-    <p class="eyebrow mono"><span>AF-001</span><span>Warrant reviewed 2026-08-28 · expires 2026-11-26</span></p>
+    <p class="eyebrow mono"><span>AF-001</span><span>Warrant reviewed 2026-12-15 · expires 2027-03-15</span></p>
     <h1 class="q">AI Fluency Index prevalences for 11 of 24 behaviours</h1>
-    <p class="standfirst">Anthropic&#x27;s AI Fluency Index reports overall prevalences for the 11 of its framework&#x27;s 24 behaviours that are directly observable in conversations, and percentage-point differences for conversations that produced an artifact, but not the artifact share and not which comparison group the differences are against. Those published numbers therefore do not identify the subgroup rates — but they do bound them. Under every feasible artifact share and under either reading of the comparison, fact-checking is between 30% and 43% less prevalent in artifact conversations, a far larger effect than the stated 3.7 percentage points suggests on a base rate of 8.7%. The three behaviours that rise in artifact conversations are Description behaviours; the three that fall are Discernment behaviours.</p>
+    <p class="standfirst">Anthropic&#x27;s AI Fluency Index reports overall prevalences for the 11 of its framework&#x27;s 24 behaviours that are directly observable in conversations, and percentage-point differences for conversations that produced an artifact, but not the artifact share and not which comparison group the differences are against. Those published numbers therefore do not identify the subgroup rates — but they do bound them. The three behaviours that rise in artifact conversations are Description behaviours; the three that fall are Discernment behaviours.</p>
   </div>
 </header>
 <main class="container" id="main">
   <section class="gsec">
     <div class="glabel"><span class="gno">01</span><span class="gname">Falsifier — what changes this claim</span></div>
     <div class="kill">
-      <p class="cond">The report states an artifact share or comparison group under which the relative reduction falls outside [30%, 43%]; or a published figure differs from the transcription; or the closed-form bound disagrees with a direct sweep over feasible shares.</p>
+      <p class="cond">A published figure differs from the transcription; or the closed-form bound disagrees with a direct sweep over feasible shares; or a feasible artifact share is shown under which the published overall rate and difference do not bound the subgroup rates.</p>
       <span class="conseq">Consequence <b>NARROW</b></span>
     </div>
     <p>This is the condition and consequence recorded in the registry. <a class="u" href="/ns/falsifiable/v1/">The vocabulary this is published in</a> defines what each consequence commits the author to.</p>
   </section>
   <section class="gsec">
     <div class="glabel"><span class="gno">02</span><span class="gname">Scope</span></div>
-    <p>Arithmetic on the figures published in the Index summary, nothing more. A pooled rate is a mixture of its subgroups, so a stated overall rate and a stated between-group difference bound each subgroup rate and their ratio; scripts/mixture_bounds.py computes those bounds in closed form and cross-checks them against a sweep. This is a re-expression of published numbers on a relative scale, not a re-analysis of the underlying conversations, to which this record has no access. It inherits every limitation the report declares: the findings are correlational, and the report states that users may perform fluency behaviours mentally without expressing them conversationally — so a fall in transcript-visible checking cannot be separated from checking that moved off-platform, which is where checking an artifact ordinarily goes. The measured evaluation gap is confounded with a measurement gap and these numbers cannot separate them. The framework is CC BY-NC-SA 4.0, copyright 2025 Rick Dakan, Joseph Feller, and Anthropic PBC; it is cited and analysed here, never redistributed or productised.</p>
+    <p>Arithmetic on the figures as transcribed from the Index summary on 2026-08-28 into scripts/mixture_bounds.py, nothing more; it does not assert that the live summary still prints those figures. A pooled rate is a mixture of its subgroups, so a stated overall rate and a stated between-group difference bound each subgroup rate and their ratio; scripts/mixture_bounds.py computes those bounds in closed form and cross-checks them against a sweep. This is a re-expression of published numbers on a relative scale, not a re-analysis of the underlying conversations, to which this record has no access. It inherits every limitation the report declares: the findings are correlational, and the report states that users may perform fluency behaviours mentally without expressing them conversationally — so a fall in transcript-visible checking cannot be separated from checking that moved off-platform, which is where checking an artifact ordinarily goes. The measured evaluation gap is confounded with a measurement gap and these numbers cannot separate them. The framework is CC BY-NC-SA 4.0, copyright 2025 Rick Dakan, Joseph Feller, and Anthropic PBC; it is cited and analysed here, never redistributed or productised.</p>
   </section>
   <section class="gsec">
     <div class="glabel"><span class="gno">03</span><span class="gname">Forbidden rescues</span></div>
@@ -270,14 +271,14 @@ footer{border-top:1px solid var(--line);margin-top:3.5rem;padding:2rem 0 3rem;co
   </section>
   <section class="gsec">
     <div class="glabel"><span class="gno">04</span><span class="gname">Non-claims — what this does not license</span></div>
-    <ul><li>not a criticism of the Index; the observability boundary and the correlational limits are the report&#x27;s own declared statements</li><li>not a claim about any individual&#x27;s competence, and not a measure of anyone&#x27;s diligence</li><li>not evidence that artifact production causes less checking — the published marginals cannot separate a behaviour change from a measurement change</li><li>no access to the underlying conversations; this is arithmetic on a published summary</li></ul>
+    <ul><li>not a criticism of the Index; the observability boundary and the correlational limits are the report&#x27;s own declared statements</li><li>not a claim about any individual&#x27;s competence, and not a measure of anyone&#x27;s diligence</li><li>not evidence that artifact production causes less checking — the published marginals cannot separate a behaviour change from a measurement change</li><li>no access to the underlying conversations; this is arithmetic on a published summary</li><li>no numeric interval for the relative reduction in fact-checking is asserted; scripts/mixture_bounds.py prints one as arithmetic output, not as a registered claim</li></ul>
   </section>
   <section class="gsec">
     <div class="glabel"><span class="gno">05</span><span class="gname">Binding and freshness</span></div>
     <dl class="meta-grid">
       <dt>Binding</dt><dd><a class="u" href="https://academy.claude.com/tutorials/the-ai-fluency-index"><code>the-ai-fluency-index</code></a><br><span class="empty-list">The published summary. Figures transcribed into scripts/mixture_bounds.py and re-asserted against this claim&#x27;s expected block on every CI run; a change upstream fires the manual trigger below rather than silently altering a bound.</span></dd>
-      <dt>Reviewed</dt><dd>2026-08-28 · window 90 days</dd>
-      <dt>Expires</dt><dd>2026-11-26 — after this date the recorded review is overdue; this does not make the claim false</dd>
+      <dt>Reviewed</dt><dd>2026-12-15 · window 90 days</dd>
+      <dt>Expires</dt><dd>2027-03-15 — after this date the recorded review is overdue; this does not make the claim false</dd>
       <dt>Triggers</dt><dd><ul class="trg"><li><span class="mono tag tag-exec">executable</span> fires when the transcribed figures or the bound change</li><li><span class="mono tag tag-manual">manual</span> the report publishes the artifact share, states which comparison group the differences are against, corrects a figure, or expands the analysis to a different sample</li></ul></dd>
       <dt>Dimensions</dt><dd><span class="dims"><span class="dim"><span class="dim-k">visibility</span>Public</span><span class="dim"><span class="dim-k">provenance</span>Machine-generated, owner-executed</span><span class="dim"><span class="dim-k">support role</span>Executed output</span><span class="dim"><span class="dim-k">maturity</span>Experimental</span></span></dd>
     </dl>

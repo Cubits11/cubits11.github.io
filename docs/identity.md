@@ -19,7 +19,7 @@ currently computes; when the census changes, these change with it.
 |---|---|
 | Person | Pranav Bhave |
 | Memorable idea | The Missing Column |
-| Field | AI Assurance · Security Engineering · Evidence Systems |
+| Field | AI evaluation & security research |
 | Lab / public record | Cubits11 |
 | Proof systems | Missing Column Census · CC-Framework · Minimum Joint Guardrail Disclosure · public corrections · claim ledger |
 | Adjacent proof | Ghost-Ark and provenance limits |
@@ -56,7 +56,7 @@ prerequisites for caring.
 
 **50 words**
 
-> Pranav Bhave is an AI assurance and security engineer working on guardrail
+> Pranav Bhave works on AI evaluation and security research: guardrail
 > composition and evidence systems. He maintains the Missing Column Census, a
 > source-bound inventory of which public guardrail evaluations preserve joint
 > evidence, and proposes the Minimum Joint Guardrail Disclosure — one table row
@@ -64,7 +64,7 @@ prerequisites for caring.
 
 **150 words**
 
-> Pranav Bhave is an AI assurance and security engineer working on guardrail
+> Pranav Bhave works on AI evaluation and security research: guardrail
 > composition, statistical bounds, and evidence systems. His flagship result is simple
 > to state: guardrail evaluations publish a score for each detector and almost
 > never publish what the stack misses together — and that missing number cannot
@@ -77,7 +77,7 @@ prerequisites for caring.
 > Minimum Joint Guardrail Disclosure: union detection and all-miss rate over one
 > denominator, with a tested reference implementation. His public record binds
 > every claim to a falsifier, records its own corrections, and re-checks itself
-> in CI. He studies computer science at Penn State.
+> in CI. He is a Penn State computer science graduate.
 
 **Speaker bio**
 
@@ -110,33 +110,46 @@ prerequisites for caring.
 
 ### LinkedIn
 
+Adopted 2026-12-15. No job title: the headline names the problem and the
+field, not a role.
+
 - **Headline:**
-  > AI Assurance · Security Engineering · Evidence Systems — guardrail
-  > composition, statistical bounds | Missing Column Census
-- **About (opening):**
-  > I measure what AI guardrail stacks miss together, and build evidence systems
-  > that show exactly what data can and cannot establish.
+  > Measuring what AI guardrail stacks miss together · AI evaluation & security
+  > research · Penn State CS '26
+- **About:**
+  > If guardrail A misses 10% of attacks and guardrail B misses 10%, the stack
+  > does not miss 1% unless their failures are independent. Most published
+  > evaluations leave out the data needed to check that. I build tools and
+  > evidence to measure the gap.
   >
-  > Most guardrail evaluations publish a score per detector and never publish
-  > what the stack misses together. That number is not recoverable from the
-  > published ones — marginal miss rates pin a joint all-miss rate only to an
-  > interval, and the independence estimate everyone reaches for is one point
-  > inside it.
+  > What I've built:
   >
-  > I maintain the Missing Column Census: a bounded, source-bound inventory of
-  > public guardrail evaluations, every row bound to its primary source with
-  > quoted passages and its own correction history. I propose the Minimum Joint
-  > Guardrail Disclosure — union detection and all-miss rate over one
-  > denominator — with a tested reference implementation.
+  > • The Missing Column: https://cubits11.github.io/missing-column/
+  > A bounded, single-reviewer census of 20 public guardrail evaluations
+  > (cutoff Aug 27, 2026). 14 share an item set and event definition, 5 publish
+  > a joint-evidence artifact, and 0 document matched operating thresholds with
+  > full exposure.
   >
-  > The record is built to be proven wrong: every claim carries a falsifier and
-  > the rescues it is not allowed to make, counts are recomputed in CI from a
-  > file anyone can check, and corrections are published rather than absorbed.
-  > When a review found an evaluation my own search had missed, the old counts
-  > were rejected in public and kept in the revision history.
+  > • CC-Framework: https://github.com/Cubits11/cc-framework
+  > A Python tool that, given only per-guardrail scores, computes the range of
+  > joint failure rates the evidence allows. Started as independent research at
+  > Penn State (IST 496, supervised by Dr. Peng Liu). No empirical result yet:
+  > the first test's measurement contract was frozen before any data was
+  > collected.
   >
-  > Open to research, engineering, and independent consulting in statistical
-  > assurance, evaluation design, and claim governance.
+  > • Ghost-Ark, Penn State S2 Lab: https://github.com/PSUCyberSecurityLab/ghost-ark
+  > A verifier for what AI-governance receipts can and cannot prove. Early
+  > stage; its AWS infrastructure is written and validated as code, not
+  > deployed.
+  >
+  > How I work: every claim on my site has a ledger entry saying what would
+  > prove it wrong, and I publish my corrections.
+  > https://cubits11.github.io/ledger/ · https://cubits11.github.io/corrections/
+  >
+  > Penn State CS '26, Cybersecurity minor · AWS Certified Cloud Practitioner
+  > and AI Practitioner
+  > Open to: AI evaluation and assurance engineering, security research
+  > engineering.
 
 ### GitHub profile
 
@@ -157,7 +170,7 @@ prerequisites for caring.
 
 ### Email signature
 
-> Pranav Bhave · AI Assurance · Security Engineering · Evidence Systems
+> Pranav Bhave · AI evaluation & security research
 > The Missing Column — what guardrail stacks miss together
 > https://cubits11.github.io/?utm_source=email&utm_medium=signature&utm_campaign=missing-column-launch&utm_content=sig
 

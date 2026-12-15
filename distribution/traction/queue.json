@@ -29,9 +29,9 @@
       "sources": [
         {
           "path": "claims.yaml",
-          "sha256": "8aba71177f5dfa3628e27e6e865934fd37a60f6cda31d45641a8e3e07c9243f3",
-          "commit": "5797caf73fcd7b7c5819cd97466413419ec980ac",
-          "url": "https://github.com/Cubits11/cubits11.github.io/blob/5797caf73fcd7b7c5819cd97466413419ec980ac/claims.yaml",
+          "sha256": "97cb2f684b29a9d8d3cd3afcc588dde4d60a1d0e618b8b3792bee884550968f7",
+          "commit": "3383a68d241daa3f1aa6ba84a9351eb88ebdf017",
+          "url": "https://github.com/Cubits11/cubits11.github.io/blob/3383a68d241daa3f1aa6ba84a9351eb88ebdf017/claims.yaml",
           "binding": "committed"
         },
         {
@@ -96,7 +96,7 @@
         "no automated replies"
       ],
       "rank_basis": "existing reproducible route; source order; no audience-performance evidence",
-      "revision": "7e41adaa5e5de27239eed264cf6ee908407c5cc18a69c01eb76c5d9d6d8e867f",
+      "revision": "550f3ebe65aa28ecc0d0fa21e6c3e2941a47ffc241809b314c8ff8ccfd75bdc2",
       "approval": null
     },
     {
@@ -121,9 +121,9 @@
       "sources": [
         {
           "path": "claims.yaml",
-          "sha256": "8aba71177f5dfa3628e27e6e865934fd37a60f6cda31d45641a8e3e07c9243f3",
-          "commit": "5797caf73fcd7b7c5819cd97466413419ec980ac",
-          "url": "https://github.com/Cubits11/cubits11.github.io/blob/5797caf73fcd7b7c5819cd97466413419ec980ac/claims.yaml",
+          "sha256": "97cb2f684b29a9d8d3cd3afcc588dde4d60a1d0e618b8b3792bee884550968f7",
+          "commit": "3383a68d241daa3f1aa6ba84a9351eb88ebdf017",
+          "url": "https://github.com/Cubits11/cubits11.github.io/blob/3383a68d241daa3f1aa6ba84a9351eb88ebdf017/claims.yaml",
           "binding": "committed"
         },
         {
@@ -196,7 +196,7 @@
         "no automated replies"
       ],
       "rank_basis": "existing reproducible route; source order; no audience-performance evidence",
-      "revision": "5f3f6974e2e7f69c8d1134232c0fbd0a159cfc38d25a3cc7311194ca90985c50",
+      "revision": "01f2c065ac8a5717840c195ffac43fc40d801674a5bbf9d61d1fab800d76afdd",
       "approval": null
     },
     {
@@ -217,9 +217,9 @@
       "sources": [
         {
           "path": "claims.yaml",
-          "sha256": "8aba71177f5dfa3628e27e6e865934fd37a60f6cda31d45641a8e3e07c9243f3",
-          "commit": "5797caf73fcd7b7c5819cd97466413419ec980ac",
-          "url": "https://github.com/Cubits11/cubits11.github.io/blob/5797caf73fcd7b7c5819cd97466413419ec980ac/claims.yaml",
+          "sha256": "97cb2f684b29a9d8d3cd3afcc588dde4d60a1d0e618b8b3792bee884550968f7",
+          "commit": "3383a68d241daa3f1aa6ba84a9351eb88ebdf017",
+          "url": "https://github.com/Cubits11/cubits11.github.io/blob/3383a68d241daa3f1aa6ba84a9351eb88ebdf017/claims.yaml",
           "binding": "committed"
         },
         {
@@ -291,7 +291,7 @@
         "no automated replies"
       ],
       "rank_basis": "existing reproducible route; source order; no audience-performance evidence",
-      "revision": "90f7f96d4f36b0d2ab720c3d69cdde6b390321f7e0cdcc4b9799fbb1491dcbcc",
+      "revision": "d2dfebebe56c89926fbbbe45d1ec24c37ea5d386b006c38d444c767780d53bcf",
       "approval": null
     },
     {
@@ -331,9 +331,9 @@
       "sources": [
         {
           "path": "claims.yaml",
-          "sha256": "8aba71177f5dfa3628e27e6e865934fd37a60f6cda31d45641a8e3e07c9243f3",
-          "commit": "5797caf73fcd7b7c5819cd97466413419ec980ac",
-          "url": "https://github.com/Cubits11/cubits11.github.io/blob/5797caf73fcd7b7c5819cd97466413419ec980ac/claims.yaml",
+          "sha256": "97cb2f684b29a9d8d3cd3afcc588dde4d60a1d0e618b8b3792bee884550968f7",
+          "commit": "3383a68d241daa3f1aa6ba84a9351eb88ebdf017",
+          "url": "https://github.com/Cubits11/cubits11.github.io/blob/3383a68d241daa3f1aa6ba84a9351eb88ebdf017/claims.yaml",
           "binding": "committed"
         },
         {
@@ -405,7 +405,7 @@
       "scheduled_at": null,
       "attribution_url": "https://cubits11.github.io/overlap/",
       "rank_basis": "constructed example; no disputed empirical headline",
-      "revision": "5371c981c162397f6ff1af0a0e65cc8751b4fea38f660cdf2e6695a5375da3e6",
+      "revision": "71afeb5328dd28bae5bd46e80dd690d2d065380de3750da83855c8379e7b6459",
       "approval": null
     }
   ]
