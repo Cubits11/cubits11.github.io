@@ -2838,3 +2838,137 @@ entries:
     - its own public-readiness review scores it for private serious-contact demo use; the site therefore
       links source rather than exhibiting its media as a flagship
   digest: 75824d8644a0bd703f05f25fa4b773990a347ad6fbfa86aa40d115c9b595e939
+- kind: transition
+  claim_id: REL-001
+  from_digest: c2898999f9e4cb4720fb31c00d1aa089fad68c42361dbfd3c21c369d5a7f686f
+  to_digest: 2c3d871deabab1e59c07fc51a24f1215c128da65e7237c21110fcdab7a7491e2
+  transition_type: NARROW
+  event_at: '2026-12-15'
+  recorded_at: '2026-12-15'
+  provenance_class: CONTEMPORANEOUS
+  direction_basis: DECLARED_HUMAN_JUDGMENT
+  evidence_refs:
+  - claims.yaml
+  - experiments/e2/freeze/sources.json
+  reason: 'Owner-requested narrowing at review (2026-12-15). The scope now records that the study is dormant:
+    no public protocol revision is bound, E2 has no collected rows, and no recruitment has begun. A non-claim
+    was added that the study will run on any timeline. The hypothesis, threshold, falsifier and forbidden
+    rescues are unchanged. This narrows what the claim licenses and adds nothing it asserts.'
+  previous_transition_digest: 75824d8644a0bd703f05f25fa4b773990a347ad6fbfa86aa40d115c9b595e939
+  to_commitment:
+    proposition: 'HYPOTHESIS — Among English-reading professionals who made or materially prepared a go/hold
+      recommendation for an AI-based system in paid work during the prior 12 months, an E2-derived dependence-aware
+      uncertainty presentation will increase HOLD decisions by at least 15 percentage points relative
+      to a stipulated-independence presentation of the same evidence.
+
+      '
+    scope: 'A preregistered, simulated practitioner decision task. It is untested, has no participant
+      data, and cannot activate until the first real conforming E2 result clears its frozen evidence,
+      legal, privacy, and ethics gates. As of 2026-12-15 it is dormant: no public protocol revision is
+      bound, E2 has no collected rows, and no recruitment has begun. It is not a claim about actual deployments,
+      customer value, safety, or general practitioner behavior.
+
+      '
+    falsifier:
+      condition: 'After exactly 360 randomized eligible practitioners and a passing missingness gate,
+        the upper endpoint of the frozen two-sided 95% Newcombe/Wilson interval for the Condition-B minus
+        Condition-A HOLD risk difference is below +15 percentage points.
+
+        '
+      consequence: REJECT
+    forbidden_rescues:
+    - do not redefine success as engagement, aesthetics, confidence, perceived sophistication, comprehension,
+      reading time, qualitative enthusiasm, or another secondary outcome
+    - do not change the 15-point threshold, E2 study or pair, task threshold, primary outcome, interval
+      method, sample target, stopping rule, or exclusions after outcomes are known
+    - do not use a post-hoc subgroup, relaxed eligibility screen, missingness filter, top-up, or rerun
+      to rescue an unfavorable primary result
+    - do not generalize a simulated task result to actual deployment, broad practitioner relevance, customer
+      value, adoption, or safety
+    non_claims:
+    - no practitioner decision, E2-derived participant packet, consent record, recruitment, or study outcome
+      exists yet
+    - this does not establish that dependence-aware evidence changes real deployment decisions, is generally
+      useful, or justifies its cost
+    - this is not a customer-demand, payment, adoption, safety, or certification claim
+    - no claim that this study will run, or will run on any timeline
+  digest: 7160ad0b78749168c2955a93e57e1a3bbb6ea8e05ccb75c90e1273c8e91de874
+- kind: transition
+  claim_id: AF-001
+  from_digest: 2a719230bd2c57ce675a1440556cd9ed0130e38dbb446454f3cd287c30dab7a5
+  to_digest: 8fb6a1e49504d512bac7cae645c2f7585d19206f40f8baf8af618a9701c07f21
+  transition_type: NARROW
+  event_at: '2026-12-15'
+  recorded_at: '2026-12-15'
+  provenance_class: CONTEMPORANEOUS
+  direction_basis: DECLARED_HUMAN_JUDGMENT
+  evidence_refs:
+  - claims.yaml
+  - scripts/mixture_bounds.py
+  reason: Owner-requested narrowing at review (2026-12-15). The proposition stated that fact-checking
+    is between 30% and 43% less prevalent in artifact conversations, but scripts/mixture_bounds.py computes
+    the exact lower edge as 29.84% and its own comment says reporting 30% claims more than the arithmetic
+    supports. Rather than widen the interval (a forbidden rescue), the numeric interval and the 'far larger
+    effect' sentence are removed, and the falsifier's interval clause goes with them. The scope is narrowed
+    to the figures as transcribed on 2026-08-28, because the live summary was not re-read at this review.
+    A non-claim records that no numeric interval is asserted. The expected block, the bound computation
+    and the other forbidden rescues are unchanged.
+  previous_transition_digest: 7160ad0b78749168c2955a93e57e1a3bbb6ea8e05ccb75c90e1273c8e91de874
+  to_commitment:
+    proposition: 'Anthropic''s AI Fluency Index reports overall prevalences for the 11 of its framework''s
+      24 behaviours that are directly observable in conversations, and percentage-point differences for
+      conversations that produced an artifact, but not the artifact share and not which comparison group
+      the differences are against. Those published numbers therefore do not identify the subgroup rates
+      — but they do bound them. The three behaviours that rise in artifact conversations are Description
+      behaviours; the three that fall are Discernment behaviours.
+
+      '
+    scope: 'Arithmetic on the figures as transcribed from the Index summary on 2026-08-28 into scripts/mixture_bounds.py,
+      nothing more; it does not assert that the live summary still prints those figures. A pooled rate
+      is a mixture of its subgroups, so a stated overall rate and a stated between-group difference bound
+      each subgroup rate and their ratio; scripts/mixture_bounds.py computes those bounds in closed form
+      and cross-checks them against a sweep. This is a re-expression of published numbers on a relative
+      scale, not a re-analysis of the underlying conversations, to which this record has no access. It
+      inherits every limitation the report declares: the findings are correlational, and the report states
+      that users may perform fluency behaviours mentally without expressing them conversationally — so
+      a fall in transcript-visible checking cannot be separated from checking that moved off-platform,
+      which is where checking an artifact ordinarily goes. The measured evaluation gap is confounded with
+      a measurement gap and these numbers cannot separate them. The framework is CC BY-NC-SA 4.0, copyright
+      2025 Rick Dakan, Joseph Feller, and Anthropic PBC; it is cited and analysed here, never redistributed
+      or productised.
+
+      '
+    falsifier:
+      condition: 'A published figure differs from the transcription; or the closed-form bound disagrees
+        with a direct sweep over feasible shares; or a feasible artifact share is shown under which the
+        published overall rate and difference do not bound the subgroup rates.
+
+        '
+      consequence: NARROW
+    forbidden_rescues:
+    - do not widen the stated interval after the fact to accommodate a figure that falls outside it
+    - do not restate the bound as an estimate of the artifact-conversation rate
+    - do not present the Description-rises / Discernment-falls pattern as causal, or as evidence that
+      artifacts reduce evaluation rather than relocate it
+    - do not repackage the framework's behaviour taxonomy into any commercial or certification artifact;
+      the licence is NonCommercial ShareAlike
+    non_claims:
+    - not a criticism of the Index; the observability boundary and the correlational limits are the report's
+      own declared statements
+    - not a claim about any individual's competence, and not a measure of anyone's diligence
+    - not evidence that artifact production causes less checking — the published marginals cannot separate
+      a behaviour change from a measurement change
+    - no access to the underlying conversations; this is arithmetic on a published summary
+    - no numeric interval for the relative reduction in fact-checking is asserted; scripts/mixture_bounds.py
+      prints one as arithmetic output, not as a registered claim
+    expected:
+      n_conversations: 9830
+      behaviours_total: 24
+      behaviours_observable: 11
+      checks_facts_overall_pct: 8.7
+      checks_facts_artifact_diff_pp: -3.7
+      checks_facts_reduction_min_pct: 29
+      checks_facts_reduction_max_pct: 43
+      behaviours_rising: 3
+      behaviours_falling: 3
+  digest: 70ab2facf93bc2a07c766f7ebbfa2a1c68ab32627acbe027006f1252144f1595
