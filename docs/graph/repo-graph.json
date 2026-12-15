@@ -278,13 +278,6 @@
    "from": "scripts/facts.py",
    "inferred": true,
    "rel": "reads",
-   "to": "resume/index.html"
-  },
-  {
-   "basis": "STATIC_REF",
-   "from": "scripts/facts.py",
-   "inferred": true,
-   "rel": "reads",
    "to": "try/index.html"
   },
   {
@@ -5410,13 +5403,6 @@
  },
  "findings": [
   {
-   "claim": "REL-001",
-   "days_left": 14,
-   "detector": "D3",
-   "review_due": "2026-11-16",
-   "severity": "REVIEW"
-  },
-  {
    "config_seed": "MC-E3-PILOT-V1-FREEZE-2026-09-06",
    "detector": "D6",
    "draw_seed": "MC-E3B-PILOT-V1-FREEZE-2026-09-06",
@@ -5446,6 +5432,31 @@
    ],
    "severity": "RECORD",
    "sha256": "22e956020cdfdd43c328f02441f003c933ee4e7083d02d9d24e414e4b42ae2e6"
+  },
+  {
+   "detector": "D8",
+   "note": "runs only when someone runs it",
+   "severity": "RECORD",
+   "test": "tests/test_agent_state.py"
+  },
+  {
+   "detector": "D8",
+   "note": "runs only when someone runs it",
+   "severity": "RECORD",
+   "test": "tests/check-status.test.cjs"
+  },
+  {
+   "detector": "D8",
+   "note": "runs only when someone runs it",
+   "severity": "RECORD",
+   "test": "tests/world.test.cjs"
+  },
+  {
+   "claim": "REL-001",
+   "days_left": 14,
+   "detector": "D3",
+   "review_due": "2026-11-16",
+   "severity": "REVIEW"
   },
   {
    "ahead": 1,
@@ -5810,24 +5821,6 @@
    "branch": "origin/rescue/commit-f8e555738fc2",
    "detector": "D4",
    "severity": "TOPOLOGY"
-  },
-  {
-   "detector": "D8",
-   "note": "runs only when someone runs it",
-   "severity": "RECORD",
-   "test": "tests/test_agent_state.py"
-  },
-  {
-   "detector": "D8",
-   "note": "runs only when someone runs it",
-   "severity": "RECORD",
-   "test": "tests/check-status.test.cjs"
-  },
-  {
-   "detector": "D8",
-   "note": "runs only when someone runs it",
-   "severity": "RECORD",
-   "test": "tests/world.test.cjs"
   }
  ],
  "generated_from": {
@@ -6458,7 +6451,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 50,
+   "days_left": 7,
    "id": "CC-001",
    "last_reviewed": "2026-08-24",
    "review_due": "2026-12-22",
@@ -6467,7 +6460,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 50,
+   "days_left": 7,
    "id": "CC-002",
    "last_reviewed": "2026-08-24",
    "review_due": "2026-12-22",
@@ -6476,7 +6469,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 50,
+   "days_left": 7,
    "id": "CC-003",
    "last_reviewed": "2026-08-24",
    "review_due": "2026-12-22",
@@ -6485,7 +6478,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 50,
+   "days_left": 7,
    "id": "CC-004",
    "last_reviewed": "2026-08-24",
    "review_due": "2026-12-22",
@@ -6494,7 +6487,7 @@
   },
   {
    "consequence": "NARROW",
-   "days_left": 50,
+   "days_left": 7,
    "id": "CC-005",
    "last_reviewed": "2026-08-24",
    "review_due": "2026-12-22",
@@ -6503,7 +6496,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 64,
+   "days_left": 21,
    "id": "CC-006",
    "last_reviewed": "2026-09-07",
    "review_due": "2027-01-05",
@@ -6512,16 +6505,16 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 14,
+   "days_left": 30,
    "id": "REL-001",
-   "last_reviewed": "2026-10-17",
-   "review_due": "2026-11-16",
+   "last_reviewed": "2026-12-15",
+   "review_due": "2027-01-14",
    "support_url": null,
    "type": "claim"
   },
   {
    "consequence": "REJECT",
-   "days_left": 60,
+   "days_left": 17,
    "id": "MC-001",
    "last_reviewed": "2026-11-02",
    "review_due": "2027-01-01",
@@ -6530,7 +6523,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 60,
+   "days_left": 17,
    "id": "MC-002",
    "last_reviewed": "2026-11-02",
    "review_due": "2027-01-01",
@@ -6539,7 +6532,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 60,
+   "days_left": 17,
    "id": "MC-003",
    "last_reviewed": "2026-11-02",
    "review_due": "2027-01-01",
@@ -6548,7 +6541,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 60,
+   "days_left": 17,
    "id": "MC-004",
    "last_reviewed": "2026-11-02",
    "review_due": "2027-01-01",
@@ -6557,16 +6550,16 @@
   },
   {
    "consequence": "NARROW",
-   "days_left": 24,
+   "days_left": 90,
    "id": "AF-001",
-   "last_reviewed": "2026-08-28",
-   "review_due": "2026-11-26",
+   "last_reviewed": "2026-12-15",
+   "review_due": "2027-03-15",
    "support_url": "https://academy.claude.com/tutorials/the-ai-fluency-index",
    "type": "claim"
   },
   {
    "consequence": "NARROW",
-   "days_left": 50,
+   "days_left": 7,
    "id": "GA-001",
    "last_reviewed": "2026-08-24",
    "review_due": "2026-12-22",
@@ -6575,7 +6568,7 @@
   },
   {
    "consequence": "NARROW",
-   "days_left": 111,
+   "days_left": 68,
    "id": "GV-001",
    "last_reviewed": "2026-10-24",
    "review_due": "2027-02-21",
@@ -6584,7 +6577,7 @@
   },
   {
    "consequence": "NARROW",
-   "days_left": 295,
+   "days_left": 252,
    "id": "GCE-001",
    "last_reviewed": "2026-08-24",
    "review_due": "2027-08-24",
@@ -6593,7 +6586,7 @@
   },
   {
    "consequence": "NARROW",
-   "days_left": 57,
+   "days_left": 14,
    "id": "SITE-001",
    "last_reviewed": "2026-08-31",
    "review_due": "2026-12-29",
@@ -6602,7 +6595,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 56,
+   "days_left": 13,
    "id": "SITE-002",
    "last_reviewed": "2026-08-30",
    "review_due": "2026-12-28",
@@ -6611,7 +6604,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 65,
+   "days_left": 22,
    "id": "E3-001",
    "last_reviewed": "2026-09-08",
    "review_due": "2027-01-06",
@@ -6620,7 +6613,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 65,
+   "days_left": 22,
    "id": "E3B-001",
    "last_reviewed": "2026-09-08",
    "review_due": "2027-01-06",
@@ -6629,7 +6622,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 67,
+   "days_left": 24,
    "id": "E6-001",
    "last_reviewed": "2026-09-10",
    "review_due": "2027-01-08",
@@ -6638,7 +6631,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 67,
+   "days_left": 24,
    "id": "E7B-001",
    "last_reviewed": "2026-09-10",
    "review_due": "2027-01-08",
@@ -6647,7 +6640,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 104,
+   "days_left": 61,
    "id": "E9-001",
    "last_reviewed": "2026-10-17",
    "review_due": "2027-02-14",
@@ -6751,6 +6744,14 @@
    "observation_rows": 1000,
    "stops": [],
    "type": "experiment"
+  },
+  {
+   "id": "distribution/traction",
+   "metric_snapshots": 3,
+   "published": 3,
+   "queued": 4,
+   "state": "owner_review_only",
+   "type": "distribution"
   },
   {
    "ahead_of_origin_main": 0,
@@ -7363,16 +7364,8 @@
    "last_commit": "2026-08-31",
    "reachable_from_origin_main": false,
    "type": "branch"
-  },
-  {
-   "id": "distribution/traction",
-   "metric_snapshots": 3,
-   "published": 3,
-   "queued": 4,
-   "state": "owner_review_only",
-   "type": "distribution"
   }
  ],
  "schema": "repo-graph v0.1",
- "stable_digest": "e1b4fbc2f22155d71bd22ba9df75b7408084a3aca016939739553ef844e6f74a"
+ "stable_digest": "20e60433ceb227205cedbe6ce34690c5f28b970b57895a79c93940927429258c"
 }
