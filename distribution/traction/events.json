@@ -17,13 +17,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "6876418dbcba28b9",
+    "id": "2dadc54dd9681fce",
     "kind": "claims",
     "source": {
       "path": "claims.yaml",
-      "sha256": "8aba71177f5dfa3628e27e6e865934fd37a60f6cda31d45641a8e3e07c9243f3",
-      "commit": "5797caf73fcd7b7c5819cd97466413419ec980ac",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/5797caf73fcd7b7c5819cd97466413419ec980ac/claims.yaml",
+      "sha256": "97cb2f684b29a9d8d3cd3afcc588dde4d60a1d0e618b8b3792bee884550968f7",
+      "commit": "3383a68d241daa3f1aa6ba84a9351eb88ebdf017",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/3383a68d241daa3f1aa6ba84a9351eb88ebdf017/claims.yaml",
       "binding": "committed"
     },
     "draft_ids": [
@@ -37,13 +37,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "640236018b28a8e3",
+    "id": "9072bb0219cd0e71",
     "kind": "claim_change",
     "source": {
       "path": "claims_history.yaml",
-      "sha256": "9e6ba132724ea089fb5badcc3c961e7ebb0e0472d95bd91b4fa9592bf3be1268",
-      "commit": "7a1061ee6bd9d710fa8fd3289703fee2e51741af",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/7a1061ee6bd9d710fa8fd3289703fee2e51741af/claims_history.yaml",
+      "sha256": "84337f3e8f2a7048d02336ff6b1ddf91da98e1ed1bd410594e2aa138bd0df99d",
+      "commit": "3383a68d241daa3f1aa6ba84a9351eb88ebdf017",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/3383a68d241daa3f1aa6ba84a9351eb88ebdf017/claims_history.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
