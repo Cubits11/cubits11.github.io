@@ -37,13 +37,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "9072bb0219cd0e71",
+    "id": "c36e5ab93ae5a546",
     "kind": "claim_change",
     "source": {
       "path": "claims_history.yaml",
-      "sha256": "84337f3e8f2a7048d02336ff6b1ddf91da98e1ed1bd410594e2aa138bd0df99d",
-      "commit": "3383a68d241daa3f1aa6ba84a9351eb88ebdf017",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/3383a68d241daa3f1aa6ba84a9351eb88ebdf017/claims_history.yaml",
+      "sha256": "954d2c9309ce23a39dd8128ac94b502dba9c45b93c4a88c88b8242957fd2924e",
+      "commit": "b752bdf0a52991b81e535009c05bb8104397467f",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/b752bdf0a52991b81e535009c05bb8104397467f/claims_history.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
