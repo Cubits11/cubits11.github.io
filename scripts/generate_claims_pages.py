@@ -278,8 +278,8 @@ ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0
         "stroke='%23C9A15E' stroke-width='3'/%3E%3C/svg%3E")
 
 OG_IMAGE = f"{SITE}/assets/img/og.jpg"
-OG_ALT = ("Pranav Bhave, AI Assurance · Security Engineering · Evidence "
-          "Systems — measuring what guardrail stacks miss together")
+OG_ALT = ("Pranav Bhave, DevSecOps Engineer — measuring what guardrail "
+          "stacks miss together")
 
 THEME_BOOT = ("<script>try{var t=localStorage.getItem('theme');"
               "if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;"
