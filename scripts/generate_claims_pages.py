@@ -445,7 +445,7 @@ PERSON = {
     "url": f"{SITE}/",
     "sameAs": [
         "https://github.com/Cubits11",
-        "https://www.linkedin.com/in/pranav-bhave-2a328721a/",
+        "https://www.linkedin.com/in/pranavbhave0206/",
         "https://x.com/PranavBhave_",
     ],
 }
