@@ -42,7 +42,7 @@ evidence:
     value: {"001": 0.25, "010": 0.25, "100": 0.25, "111": 0.25}
   - fact: CC-003.support_commit
     kind: REGISTRY
-    value: ee61a710243c74ec49d5896167d0913327e6b5d3
+    value: f0192897fe5c4d1539786c3edee0ff4d916884b7
 objects:
   - object: the two cubes and the mass on their corners
     status: CONSTRUCTED
@@ -56,7 +56,7 @@ objects:
 evidence_commits:
   - claim: CC-003
     repo: Cubits11/cc-framework
-    commit: ee61a710243c74ec49d5896167d0913327e6b5d3
+    commit: f0192897fe5c4d1539786c3edee0ff4d916884b7
 falsifier: >
   The frozen E1 construction fails to retain equal singleton (0.5) and
   pairwise (0.25) values while yielding three-way probabilities 0 (even) and

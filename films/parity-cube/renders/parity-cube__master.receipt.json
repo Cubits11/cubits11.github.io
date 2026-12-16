@@ -2,8 +2,8 @@
  "film": "parity-cube",
  "format": "master",
  "title": "The Parity Cube",
- "rendered_from_head": "c8c85399f7ff2a83710c966a9096f93f69c0c106",
- "rendered_on": "2026-10-17",
+ "rendered_from_head": "ea8482a75e6eab179f7f8e07f338e5659cf5ab5d",
+ "rendered_on": "2026-12-16",
  "inputs": {
   "film.html": "cb47755a548e538490732ea04d8e0c0282f40882ec480af4b7a36e8cbfdae594",
   "films/lib/film.js": "62648bbc6b91a5b7f5748633cc38d691152005976a5c18b63463711c2c2ff5fb",
@@ -13,7 +13,7 @@
   "file": "films/data/facts.json",
   "over": "facts_used",
   "rule": "sha256 of canonical JSON {fact_id: value} over facts_used (sorted keys, separators ',' ':', ASCII)",
-  "sha256": "942e7ebdcb94fa2f75faedb8c898942014e08d954afa01af7de710b8e1f98303"
+  "sha256": "33819bb8fd7873a0fe7303bdc79fa65fff3bac54859146aae608ff0fe74d8c27"
  },
  "capture": {
   "method": "canvas-png",
@@ -21,8 +21,8 @@
   "pixel_equivalent": true
  },
  "runtime": {
-  "chrome": "155.0.8059.82",
-  "ffmpeg": "ffmpeg-macos-aarch64-v7.1",
+  "chrome": "158.0.8127.88",
+  "ffmpeg": "ffmpeg-linux-x86_64-v9.0.2",
   "crf": 20
  },
  "fps": 30,
@@ -31,7 +31,7 @@
  "phone_text": null,
  "width": 1920,
  "height": 1080,
- "frames_digest": "398cd598044617b45d347d7c889f54918aed0ea9f786da66ecb3433e80be6014",
+ "frames_digest": "6f5dd12c7a9fc2bacc74bb28948bdc3a3211a3c73832e2fb1fbe1e80b950b8d0",
  "determinism": {
   "sampled_frames": 5,
   "identical": true
@@ -48,8 +48,8 @@
  ],
  "outputs": {
   "master": "renders/parity-cube__master.mp4",
-  "master_sha256": "a74ced50b1f00061226d3448be7d1a8c50bb751a658c4e8200692592fb267e31",
-  "master_bytes": 1387902,
+  "master_sha256": "4bf98817e4536e73db7558bac68502a9a6e9bbe865b1247f9002aab51fea819e",
+  "master_bytes": 1420013,
   "master_duration_probe_s": 32.03,
   "poster": "renders/parity-cube__master.poster.png",
   "poster_t": 20.5,
@@ -76,5 +76,5 @@
   ],
   "phone_previews": []
  },
- "render_seconds": 119.7
+ "render_seconds": 29.0
 }

@@ -62,10 +62,10 @@ objects:
 evidence_commits:
 - claim: CC-001
   repo: Cubits11/cc-framework
-  commit: 167aa1ee514ee3d797ed9be2c60120d0c1db71f6
+  commit: 815912a22cb180dc924a870e306cdcd52d3fbd59
 - claim: CC-004
   repo: Cubits11/cc-framework
-  commit: 167aa1ee514ee3d797ed9be2c60120d0c1db71f6
+  commit: 815912a22cb180dc924a870e306cdcd52d3fbd59
 falsifier: A clean-clone execution of the bound kernel on marginals (0.10, 0.10) returns AND bounds other than
   [0.0, 0.10], or a witness that fails a marginal check at tolerance 1e-9 (CC-001 / CC-004, REJECT); or any
   rendered frame changes a guard miss counter from 10/100 while the shared count moves, or depicts sequential

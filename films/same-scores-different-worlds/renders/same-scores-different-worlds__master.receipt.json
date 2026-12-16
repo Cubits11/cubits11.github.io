@@ -2,8 +2,8 @@
  "film": "same-scores-different-worlds",
  "format": "master",
  "title": "Same Scores, Different Worlds",
- "rendered_from_head": "c8c85399f7ff2a83710c966a9096f93f69c0c106",
- "rendered_on": "2026-10-17",
+ "rendered_from_head": "ea8482a75e6eab179f7f8e07f338e5659cf5ab5d",
+ "rendered_on": "2026-12-16",
  "inputs": {
   "film.html": "3a30873740f0bf17007e5a767f9fd470738ac65f2a0eb95ab2da47aaec2d8413",
   "films/lib/film.js": "62648bbc6b91a5b7f5748633cc38d691152005976a5c18b63463711c2c2ff5fb",
@@ -13,7 +13,7 @@
   "file": "films/data/facts.json",
   "over": "facts_used",
   "rule": "sha256 of canonical JSON {fact_id: value} over facts_used (sorted keys, separators ',' ':', ASCII)",
-  "sha256": "0a83af15fb66b1f87514e082c12c01e8c34828336f212524ab33581346eb1703"
+  "sha256": "c882bab55d342eea3999ab9a853bdff5f3190d65fbc53b4edc9ffc4230408ae7"
  },
  "capture": {
   "method": "canvas-png",
@@ -21,8 +21,8 @@
   "pixel_equivalent": true
  },
  "runtime": {
-  "chrome": "155.0.8059.82",
-  "ffmpeg": "ffmpeg-macos-aarch64-v7.1",
+  "chrome": "158.0.8127.88",
+  "ffmpeg": "ffmpeg-linux-x86_64-v9.0.2",
   "crf": 20
  },
  "fps": 30,
@@ -31,7 +31,7 @@
  "phone_text": null,
  "width": 1920,
  "height": 1080,
- "frames_digest": "066a43fa9f81c4030faa6c313ed3ec61e8b6d01bfb87b9e30ce7769216f349fb",
+ "frames_digest": "d9951002536b182152e6fe043a342bf81bb61b8339bb68b6f62a39f04ecfe4f7",
  "determinism": {
   "sampled_frames": 5,
   "identical": true
@@ -48,8 +48,8 @@
  ],
  "outputs": {
   "master": "renders/same-scores-different-worlds__master.mp4",
-  "master_sha256": "ebeae99a0036fd97b25007ee3c9f3cc43cd96864c2d7aa8491ff7c8df82f01f8",
-  "master_bytes": 708825,
+  "master_sha256": "ad9679c21df2d6bd851e1b011b6e64a3ee5baa879bd19a430ee306d0f39925cb",
+  "master_bytes": 698178,
   "master_duration_probe_s": 30.03,
   "poster": "renders/same-scores-different-worlds__master.poster.png",
   "poster_t": 20,
@@ -76,5 +76,5 @@
   ],
   "phone_previews": []
  },
- "render_seconds": 56.6
+ "render_seconds": 25.1
 }

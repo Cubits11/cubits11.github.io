@@ -67,7 +67,7 @@ evidence:
   - 0.1
 - fact: CC-001.support_commit
   kind: REGISTRY
-  value: 167aa1ee514ee3d797ed9be2c60120d0c1db71f6
+  value: 815912a22cb180dc924a870e306cdcd52d3fbd59
 objects:
 - object: the 100-item population sheet and which cells each guard misses
   status: ILLUSTRATIVE
@@ -86,10 +86,10 @@ objects:
 evidence_commits:
 - claim: CC-001
   repo: Cubits11/cc-framework
-  commit: 167aa1ee514ee3d797ed9be2c60120d0c1db71f6
+  commit: 815912a22cb180dc924a870e306cdcd52d3fbd59
 - claim: CC-004
   repo: Cubits11/cc-framework
-  commit: 167aa1ee514ee3d797ed9be2c60120d0c1db71f6
+  commit: 815912a22cb180dc924a870e306cdcd52d3fbd59
 falsifier: 'A clean-clone execution of the bound kernel on marginals (0.10, 0.10) returns AND bounds other
   than [0.0, 0.10], or a witness distribution that fails nonnegativity, the unit sum, either marginal, or endpoint
   attainment at tolerance 1e-9 (CC-001 / CC-004 falsifiers, consequence REJECT); or the film''s rendered counters

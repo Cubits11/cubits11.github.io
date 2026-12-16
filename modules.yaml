@@ -94,7 +94,7 @@ modules:
     claim_ids: [CC-003]
     visualization:
       label: The parity construction, in the frozen E1 study
-      href: https://github.com/Cubits11/cc-framework/blob/ee61a710243c74ec49d5896167d0913327e6b5d3/docs/research/E1_DEPENDENCE_EVIDENCE_STUDY.md
+      href: https://github.com/Cubits11/cc-framework/blob/f0192897fe5c4d1539786c3edee0ff4d916884b7/docs/research/E1_DEPENDENCE_EVIDENCE_STUDY.md
     sections:
       observed: >
         A constructed three-binary-guardrail case: every singleton failure

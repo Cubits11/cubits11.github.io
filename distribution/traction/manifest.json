@@ -2,12 +2,12 @@
   "version": 1,
   "generator": "scripts/distribute.py",
   "outputs": {
-    "events.json": "8261ab2d1d39fa1d6b0d9ae7269f1ea9ece5b0b5906aa92435c90d8eba6d6324",
-    "drafts.json": "f5a4b1d91e31e6176c5cd55f3ad506b86e4879b9ce23de606252ad4df709677e",
-    "queue.json": "213ee27c8eb61da516476a44cf3f168c161719f4281385827c75cca0b9147c97",
+    "events.json": "ef0abd8c8b7cf493654dcb7237eccd2f9aeba44d690db40635922c9ea12e5fd4",
+    "drafts.json": "8f01bdab366d87e3dc34ed7cee476c0e9734791b35c1ff36f21d7c9a06eccd06",
+    "queue.json": "a7c1e487cebd1dfaa7f96ff54b43886d476b11d6c07a2ccbd0e168fa366687c1",
     "dashboard.json": "988051f7c9d5b82684071ab29fdb52a891ce0f93470405f402cc6beff62d04bb",
     "experiments.json": "604a2a40db52756f7cb4fd97e0f3f15eb7639b0c1a28e5bb95cbef738e4d139e",
-    "dashboard.html": "bdd57844ab67c408544f4c13cb2e0d02942d7362d474edd529c14ba6a9a20191"
+    "dashboard.html": "7791f8140baf0b9a8eb919363f1d278eadc4edf5e4afda348eb0275135a89b43"
   },
   "gate": "python3 scripts/distribute.py --check",
   "publishing": "publish stage under owner approval (approvals.json) and environment credentials; owner decision 2026-09-07"

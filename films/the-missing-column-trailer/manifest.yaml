@@ -118,10 +118,10 @@ objects:
 evidence_commits:
 - claim: CC-001
   repo: Cubits11/cc-framework
-  commit: 167aa1ee514ee3d797ed9be2c60120d0c1db71f6
+  commit: 815912a22cb180dc924a870e306cdcd52d3fbd59
 - claim: CC-004
   repo: Cubits11/cc-framework
-  commit: 167aa1ee514ee3d797ed9be2c60120d0c1db71f6
+  commit: 815912a22cb180dc924a870e306cdcd52d3fbd59
 - claim: MC-001
   repo: Cubits11/cubits11.github.io
   commit: 6a6f587a2c0a5dbd1e8fea065c383938877fe3b0

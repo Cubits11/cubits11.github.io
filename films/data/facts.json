@@ -2,7 +2,7 @@
  "_generated_by": "scripts/films/bind_facts.py — DO NOT EDIT; regenerate and re-inspect the films",
  "_inputs": {
   "census.yaml": "e392c61048ed6b15291661f68cc83d368713dd7bd67e1572beb598a41e828542",
-  "claims.yaml": "97cb2f684b29a9d8d3cd3afcc588dde4d60a1d0e618b8b3792bee884550968f7"
+  "claims.yaml": "1721e1bedcf08a1e72bed53acfce5943c6ced4afa037124cb07daf9bf26f2142"
  },
  "_kinds": [
   "OBSERVED",
@@ -106,7 +106,7 @@
    "claim": "CC-001",
    "kind": "REGISTRY",
    "source": "claims.yaml:CC-001.support.commit",
-   "value": "167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
+   "value": "815912a22cb180dc924a870e306cdcd52d3fbd59"
   },
   "CC-003.even_atoms": {
    "claim": "CC-003",
@@ -147,7 +147,7 @@
    "claim": "CC-003",
    "kind": "REGISTRY",
    "source": "claims.yaml:CC-003.support.commit",
-   "value": "ee61a710243c74ec49d5896167d0913327e6b5d3"
+   "value": "f0192897fe5c4d1539786c3edee0ff4d916884b7"
   },
   "CC-003.triple_even": {
    "claim": "CC-003",

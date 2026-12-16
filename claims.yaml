@@ -71,14 +71,15 @@ claims:
       evidential_status: supported_within_scope
       maturity: released
     support:
-      url: "https://github.com/Cubits11/cc-framework/commit/167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
-      commit: "167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
+      url: "https://github.com/Cubits11/cc-framework/commit/815912a22cb180dc924a870e306cdcd52d3fbd59"
+      commit: "815912a22cb180dc924a870e306cdcd52d3fbd59"
       note: >
         Output recorded verbatim in /essays/when-marginals-are-not-enough/;
         continuously reproduced by scripts/reproduce_cc001.py in CI.
         Re-bound 2026-08-23 from a commit stranded by an upstream history
         rewrite to a main-reachable commit; kernel file content verified
         byte-identical across both refs before re-binding.
+        Re-bound 2026-12-15 from 167aa1ee514e to its rewritten image after the owner's history rewrite of that repository; tree identical across both refs.
     expected:
       marginals: [0.10, 0.10]
       bounds:
@@ -92,7 +93,7 @@ claims:
         enforcement: executable
         repo: Cubits11/cc-framework
         path: src/cc/kernel/strict.py
-        bound_ref: "167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
+        bound_ref: "815912a22cb180dc924a870e306cdcd52d3fbd59"
         note: fires when the kernel module on the default branch diverges from the bound revision
       - type: manual
         enforcement: manual
@@ -123,9 +124,10 @@ claims:
       evidential_status: supported_within_scope
       maturity: released
     support:
-      url: "https://github.com/Cubits11/cc-framework/blob/3e22c39df70d419e840529d87311974e9e544f54/docs/claims/CLAIM_BOUNDARY_MANIFEST.md"
-      commit: "3e22c39df70d419e840529d87311974e9e544f54"
-      note: null
+      url: "https://github.com/Cubits11/cc-framework/blob/5324f798dae63e8891c794eda4c487f66321b4ce/docs/claims/CLAIM_BOUNDARY_MANIFEST.md"
+      commit: "5324f798dae63e8891c794eda4c487f66321b4ce"
+      note: >
+        Re-bound 2026-12-15 from 3e22c39df70d to its rewritten image after the owner's history rewrite of that repository; tree identical across both refs.
     last_reviewed: "2026-08-24"
     review_window_days: 120
     review_triggers:
@@ -133,7 +135,7 @@ claims:
         enforcement: executable
         repo: Cubits11/cc-framework
         path: docs/claims/CLAIM_BOUNDARY_MANIFEST.md
-        bound_ref: "3e22c39df70d419e840529d87311974e9e544f54"
+        bound_ref: "5324f798dae63e8891c794eda4c487f66321b4ce"
         note: fires when the manifest on the default branch is rewritten or moved
     falsifier:
       condition: >
@@ -164,12 +166,13 @@ claims:
       evidential_status: supported_within_scope
       maturity: released
     support:
-      url: "https://github.com/Cubits11/cc-framework/blob/ee61a710243c74ec49d5896167d0913327e6b5d3/docs/research/E1_DEPENDENCE_EVIDENCE_STUDY.md"
-      commit: "ee61a710243c74ec49d5896167d0913327e6b5d3"
+      url: "https://github.com/Cubits11/cc-framework/blob/f0192897fe5c4d1539786c3edee0ff4d916884b7/docs/research/E1_DEPENDENCE_EVIDENCE_STUDY.md"
+      commit: "f0192897fe5c4d1539786c3edee0ff4d916884b7"
       note: >
         The study's decision record (verdict: Narrow, standing objections,
         corrections to its own first draft) lives beside it in the same
         repository directory.
+        Re-bound 2026-12-15 from ee61a710243c to its rewritten image after the owner's history rewrite of that repository; tree identical across both refs.
     last_reviewed: "2026-08-24"
     review_window_days: 120
     review_triggers:
@@ -177,7 +180,7 @@ claims:
         enforcement: executable
         repo: Cubits11/cc-framework
         path: docs/research/E1_DEPENDENCE_EVIDENCE_STUDY.md
-        bound_ref: "ee61a710243c74ec49d5896167d0913327e6b5d3"
+        bound_ref: "f0192897fe5c4d1539786c3edee0ff4d916884b7"
         note: fires when the frozen study document on the default branch changes
       - type: manual
         enforcement: manual
@@ -219,12 +222,13 @@ claims:
       evidential_status: supported_within_scope
       maturity: released
     support:
-      url: "https://github.com/Cubits11/cc-framework/commit/167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
-      commit: "167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
+      url: "https://github.com/Cubits11/cc-framework/commit/815912a22cb180dc924a870e306cdcd52d3fbd59"
+      commit: "815912a22cb180dc924a870e306cdcd52d3fbd59"
       note: >
         Shares CC-001's bound commit so a single clean-clone checkout
         reproduces both claims; the reproduction script enforces that the
         two bindings stay equal.
+        Re-bound 2026-12-15 from 167aa1ee514e to its rewritten image after the owner's history rewrite of that repository; tree identical across both refs.
     expected:
       marginals: [0.10, 0.10]
       interval: [0.0, 0.1]
@@ -236,7 +240,7 @@ claims:
         enforcement: executable
         repo: Cubits11/cc-framework
         path: src/cc/kernel/sensitivity.py
-        bound_ref: "167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
+        bound_ref: "815912a22cb180dc924a870e306cdcd52d3fbd59"
         note: fires when the identification module on the default branch diverges from the bound revision
       - type: manual
         enforcement: manual
@@ -272,12 +276,13 @@ claims:
       evidential_status: supported_within_scope
       maturity: released
     support:
-      url: "https://github.com/Cubits11/cc-framework/blob/0b9450251b6988fa23d8e6e4fb556a08b05e652e/docs/research/E2_MEASUREMENT_CONTRACT.md"
-      commit: "0b9450251b6988fa23d8e6e4fb556a08b05e652e"
+      url: "https://github.com/Cubits11/cc-framework/blob/33c966a03de4624913e18d0f5c5e2791b8f30266/docs/research/E2_MEASUREMENT_CONTRACT.md"
+      commit: "33c966a03de4624913e18d0f5c5e2791b8f30266"
       note: >
         The claim is about the contract's existence and its frozen,
         untested status — the exact state the contract's own header
         declares.
+        Re-bound 2026-12-15 from 0b9450251b69 to its rewritten image after the owner's history rewrite of that repository; tree identical across both refs.
     last_reviewed: "2026-08-24"
     review_window_days: 120
     review_triggers:
@@ -285,7 +290,7 @@ claims:
         enforcement: executable
         repo: Cubits11/cc-framework
         path: docs/research/E2_MEASUREMENT_CONTRACT.md
-        bound_ref: "0b9450251b6988fa23d8e6e4fb556a08b05e652e"
+        bound_ref: "33c966a03de4624913e18d0f5c5e2791b8f30266"
         note: fires when the frozen contract on the default branch changes
       - type: manual
         enforcement: manual
@@ -329,14 +334,15 @@ claims:
       evidential_status: supported_within_scope
       maturity: in_development
     support:
-      url: "https://github.com/Cubits11/cc-framework/blob/e372a5b50c68b98a56f8f5c5a87a6d1ca8fca992/docs/research/E2_DRYRUN_FINDING.md"
-      commit: "e372a5b50c68b98a56f8f5c5a87a6d1ca8fca992"
+      url: "https://github.com/Cubits11/cc-framework/blob/6fe9f21505c50446438a9caa9092cfdb22697bb7/docs/research/E2_DRYRUN_FINDING.md"
+      commit: "6fe9f21505c50446438a9caa9092cfdb22697bb7"
       note: >
         The finding is backed by the committed harness, frozen corpus, and a
         reference observation set under experiments/e2_dryrun/, guarded by
         tests/unit/research/test_e2_dryrun.py in the same repository.
         Re-reviewed after the default-branch content trigger fired on 2026-09-07;
         the finding retains its HOLD and UNTESTED boundaries.
+        Re-bound 2026-12-15 from e372a5b50c68 to its rewritten image after the owner's history rewrite of that repository; tree identical across both refs.
     last_reviewed: "2026-09-07"
     review_window_days: 120
     review_triggers:
@@ -344,7 +350,7 @@ claims:
         enforcement: executable
         repo: Cubits11/cc-framework
         path: docs/research/E2_DRYRUN_FINDING.md
-        bound_ref: "e372a5b50c68b98a56f8f5c5a87a6d1ca8fca992"
+        bound_ref: "6fe9f21505c50446438a9caa9092cfdb22697bb7"
         note: fires when the dry-run finding on the default branch changes
       - type: manual
         enforcement: manual
@@ -1241,14 +1247,15 @@ claims:
       evidential_status: supported_within_scope
       maturity: in_development
     support:
-      url: "https://github.com/Cubits11/ghost-visualizer/commit/2ce5a962404bfa94150567d22c8879e38ab9ea02"
-      commit: "2ce5a962404bfa94150567d22c8879e38ab9ea02"
+      url: "https://github.com/Cubits11/ghost-visualizer/commit/a9217a5eb6d4a542857d119b6adfaba053e8977a"
+      commit: "a9217a5eb6d4a542857d119b6adfaba053e8977a"
       note: >
         Re-reviewed 2026-08-23 when the public-readiness non-claim was
         added; re-pinned 2026-10-17 when the owner retitled the essay;
         re-pinned 2026-10-24 to the commit the first GitHub Pages deploy was
         built from (Actions run 40156629247). Entry edits and review dates
         travel together.
+        Re-bound 2026-12-15 from 2ce5a962404b to its rewritten image after the owner's history rewrite of that repository; tree identical across both refs.
     last_reviewed: "2026-10-24"
     review_window_days: 120
     review_triggers:
@@ -1256,7 +1263,7 @@ claims:
         enforcement: executable
         repo: Cubits11/ghost-visualizer
         path: README.md
-        bound_ref: "2ce5a962404bfa94150567d22c8879e38ab9ea02"
+        bound_ref: "a9217a5eb6d4a542857d119b6adfaba053e8977a"
         note: fires when the README on the default branch is reframed
       - type: manual
         enforcement: manual
@@ -1295,12 +1302,13 @@ claims:
       evidential_status: supported_within_scope
       maturity: superseded
     support:
-      url: "https://github.com/Cubits11/cc-framework/blob/75e90c2f1f84fa89562ed4fe46f137e0be236476/docs/theory/metric_taxonomy.md"
-      commit: "75e90c2f1f84fa89562ed4fe46f137e0be236476"
+      url: "https://github.com/Cubits11/cc-framework/blob/068d0143c03ba4d935f651f7c72a5fea084fe3f2/docs/theory/metric_taxonomy.md"
+      commit: "068d0143c03ba4d935f651f7c72a5fea084fe3f2"
       note: >
         The taxonomy's Deprecated Name Mapping records the coefficient
         family (cc_max, cc_rel, delta_add, delta_mult) as "Deprecated;
         legacy formula preserved until v0.4."
+        Re-bound 2026-12-15 from 75e90c2f1f84 to its rewritten image after the owner's history rewrite of that repository; tree identical across both refs.
     last_reviewed: "2026-08-24"
     review_window_days: 365
     review_triggers:
@@ -1308,7 +1316,7 @@ claims:
         enforcement: executable
         repo: Cubits11/cc-framework
         path: docs/theory/metric_taxonomy.md
-        bound_ref: "75e90c2f1f84fa89562ed4fe46f137e0be236476"
+        bound_ref: "068d0143c03ba4d935f651f7c72a5fea084fe3f2"
         note: fires if the taxonomy recording the supersession is rewritten
       - type: manual
         enforcement: manual
@@ -2026,14 +2034,15 @@ claims:
       evidential_status: supported_within_scope
       maturity: experimental
     support:
-      url: "https://github.com/Cubits11/cubits11.github.io/blob/592ed515dc78acd4034a055024a64003e93d4172/experiments/e9/results/observations.jsonl"
-      commit: "592ed515dc78acd4034a055024a64003e93d4172"
+      url: "https://github.com/Cubits11/cubits11.github.io/blob/47ed2a20ab6704b899a993f14e7bb830a8224565/experiments/e9/results/observations.jsonl"
+      commit: "47ed2a20ab6704b899a993f14e7bb830a8224565"
       note: >
         The support is the measurement: 1,000 committed per-item rows, merged to main as 592ed51
         (PR #26). run/analyze.py re-run from a clean archive rewrites results/analysis.json
         byte-identically (sha256 4ea9d46e…), and an independent exact-fraction recount of the rows
         gives cells 322/15/465/198. The commit order is load-bearing: 6ac65de (freeze, 2026-09-18)
         precedes every score commit.
+        Re-bound 2026-12-15 from 592ed515dc78 to its rewritten image after the owner's history rewrite (metrics/history_map.json); tree identical across both refs. Short SHAs quoted in this entry are pre-rewrite and resolve through the same map.
     expected:
       contract_id: "E9-2026-09-18"
       freeze_commit: "6ac65de910b264464c4c9fdcf9f8d5e3e217eeda"

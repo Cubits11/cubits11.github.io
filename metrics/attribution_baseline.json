@@ -1,11 +1,17 @@
 {
-  "commit": "f5c63d2455aeab475f73854ec22bc28ff07b1804",
+  "commit": "7c15fb1f48782120493e55b3d33b180882bb4f71",
   "recorded": "2026-10-17",
-  "rule": "From this commit forward, every commit on this repository carries a Cubits11 author and committer and no machine-attribution trailer. Enforced by scripts/verify_attribution.py; prevented by .githooks/commit-msg. Commits before this point are not rewritten: their SHAs are pinned by published permalinks that a rewrite would break.",
+  "rule": "From this commit forward, every commit on this repository carries a Cubits11 author and committer and no machine-attribution trailer. Enforced by scripts/verify_attribution.py; prevented by .githooks/commit-msg. On 2026-12-15 the owner rewrote the whole history to remove agent attribution from pre-baseline commits too; this SHA is the rewritten image of f5c63d2, and metrics/history_map.json records every old-to-new pair.",
   "decided_by": "owner, 2026-10-17",
   "moved_from": {
     "commit": "f2249c113335feb8b2a3ccb9e4cd9951e002592a",
     "recorded": "2026-09-22",
     "reason": "Five owner commits made in the GitHub web editor on 2026-10-17 (8f199a0, c183a1b, 5f318fc, accd46f, fa7aee8) carry author Cubits11 and committer GitHub; they are on main and cannot be rewritten. The owner moved the start point to the main tip that contains them rather than widen the rule."
+  },
+  "rewritten": {
+    "recorded": "2026-12-15",
+    "decided_by": "owner, 2026-12-15",
+    "previous_commit": "f5c63d2455aeab475f73854ec22bc28ff07b1804",
+    "reason": "The owner chose to remove every agent co-author trailer, session line and agent author from all history. The earlier rule kept history to protect published permalinks; those old-SHA links now resolve only through GitHub's retained pull-request refs, and the map in metrics/history_map.json translates them for the verifiers."
   }
 }
