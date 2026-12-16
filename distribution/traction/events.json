@@ -1,12 +1,12 @@
 [
   {
-    "id": "513facf05357ec75",
+    "id": "20aa25fafb331e27",
     "kind": "census",
     "source": {
       "path": "census.yaml",
       "sha256": "e392c61048ed6b15291661f68cc83d368713dd7bd67e1572beb598a41e828542",
-      "commit": "5797caf73fcd7b7c5819cd97466413419ec980ac",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/5797caf73fcd7b7c5819cd97466413419ec980ac/census.yaml",
+      "commit": "280cd12f54793f01541e79847ed96796f312703f",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/280cd12f54793f01541e79847ed96796f312703f/census.yaml",
       "binding": "committed"
     },
     "draft_ids": [
@@ -17,13 +17,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "2dadc54dd9681fce",
+    "id": "b49bd08f636206eb",
     "kind": "claims",
     "source": {
       "path": "claims.yaml",
-      "sha256": "97cb2f684b29a9d8d3cd3afcc588dde4d60a1d0e618b8b3792bee884550968f7",
-      "commit": "3383a68d241daa3f1aa6ba84a9351eb88ebdf017",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/3383a68d241daa3f1aa6ba84a9351eb88ebdf017/claims.yaml",
+      "sha256": "1721e1bedcf08a1e72bed53acfce5943c6ced4afa037124cb07daf9bf26f2142",
+      "commit": "fe3bd36e1eddd60bb170d094bb49fde2adf003ff",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/fe3bd36e1eddd60bb170d094bb49fde2adf003ff/claims.yaml",
       "binding": "committed"
     },
     "draft_ids": [
@@ -37,13 +37,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "c36e5ab93ae5a546",
+    "id": "b4917b67a415c339",
     "kind": "claim_change",
     "source": {
       "path": "claims_history.yaml",
       "sha256": "954d2c9309ce23a39dd8128ac94b502dba9c45b93c4a88c88b8242957fd2924e",
-      "commit": "b752bdf0a52991b81e535009c05bb8104397467f",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/b752bdf0a52991b81e535009c05bb8104397467f/claims_history.yaml",
+      "commit": "9e1fbdb9ecf2ca4a22e072c7c03c586c22373e7e",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/9e1fbdb9ecf2ca4a22e072c7c03c586c22373e7e/claims_history.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -52,13 +52,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "c93d03ba49aff94d",
+    "id": "63de5c90b34437ef",
     "kind": "metrics",
     "source": {
       "path": "distribution/outcomes.yaml",
       "sha256": "91f5decd619427fdb700ce5a458f73453402fc06c9b25a5c1ed039a74c64ef38",
-      "commit": "baf018bfd3997716cc8800f51861bb81edd98652",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/baf018bfd3997716cc8800f51861bb81edd98652/distribution/outcomes.yaml",
+      "commit": "b371f8e73e540c6258ac134f3b19b98506a74d13",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/b371f8e73e540c6258ac134f3b19b98506a74d13/distribution/outcomes.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -67,13 +67,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "efe7478b75973a57",
+    "id": "a51fdb04f6af6bc7",
     "kind": "visualization",
     "source": {
       "path": "docs/graph/organism.receipt.json",
       "sha256": "f64e07eb67094c7f233825eca31c884ae613dc7043f40ca85b5476e348adc03b",
-      "commit": "0aad901b19332f8f799d532a7b364faa23ff1800",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/0aad901b19332f8f799d532a7b364faa23ff1800/docs/graph/organism.receipt.json",
+      "commit": "98f3309609ed1db12e9deb72ff9b30064cc155d3",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/98f3309609ed1db12e9deb72ff9b30064cc155d3/docs/graph/organism.receipt.json",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -82,13 +82,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "740172d7142d68db",
+    "id": "32d7389454555b78",
     "kind": "freeze",
     "source": {
       "path": "experiments/e2/freeze/msbench_item_ids.json",
       "sha256": "bb4880ee92a302f5c1b76c5cdc784049f6988699b32898e9cd4ded5fa8019ee6",
-      "commit": "e5729e38cca929bcdfa56b3cd40af4bbcab82c7c",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/e5729e38cca929bcdfa56b3cd40af4bbcab82c7c/experiments/e2/freeze/msbench_item_ids.json",
+      "commit": "f47f9a21a90766254aa5ec23652c56f80d037f69",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/f47f9a21a90766254aa5ec23652c56f80d037f69/experiments/e2/freeze/msbench_item_ids.json",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -97,13 +97,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "4eaa6b8df50e123b",
+    "id": "049abb8ddc619e3c",
     "kind": "freeze",
     "source": {
       "path": "experiments/e2/freeze/sources.json",
       "sha256": "1c8280fad9752871bdaaa9331f7a8d7aa84934046878b2ce86a2f28171a7e189",
-      "commit": "e5729e38cca929bcdfa56b3cd40af4bbcab82c7c",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/e5729e38cca929bcdfa56b3cd40af4bbcab82c7c/experiments/e2/freeze/sources.json",
+      "commit": "f47f9a21a90766254aa5ec23652c56f80d037f69",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/f47f9a21a90766254aa5ec23652c56f80d037f69/experiments/e2/freeze/sources.json",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -112,13 +112,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "45ed9957b34c40a7",
+    "id": "e42bf8e7da8bd8a4",
     "kind": "experiment",
     "source": {
       "path": "experiments/e3/PREREG.md",
       "sha256": "b08f6c0b9eae0bfda4adf198018275324c9af090a1d77554202dcf3505224732",
-      "commit": "14ca60826fa284317d5c20dece19e7422d1161b6",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/14ca60826fa284317d5c20dece19e7422d1161b6/experiments/e3/PREREG.md",
+      "commit": "75f1642ec919d1e5bce1f8c5eba20a27eecbc605",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/75f1642ec919d1e5bce1f8c5eba20a27eecbc605/experiments/e3/PREREG.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -127,13 +127,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "38d33285adf4f5b4",
+    "id": "4b07f583eb7111a3",
     "kind": "result",
     "source": {
       "path": "experiments/e3/RESULT.md",
       "sha256": "3d8b6af2311c5c39362d2bc7fb9fd451fd5e43afafae8ec0e665e06432e333ad",
-      "commit": "f3a6a1e1c23cf99e9732858635b3247ee0e5c489",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/f3a6a1e1c23cf99e9732858635b3247ee0e5c489/experiments/e3/RESULT.md",
+      "commit": "0ad89fdfac2b0ccaeebad289c1f104a8aa08b628",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/0ad89fdfac2b0ccaeebad289c1f104a8aa08b628/experiments/e3/RESULT.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -142,13 +142,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "b150558d11c66b04",
+    "id": "6f235fc2f7c9ef2b",
     "kind": "contradiction",
     "source": {
       "path": "experiments/e3/STOP-2026-09-06.md",
       "sha256": "729400925b9e43be793dd9c3311c20db147bc68f1a78b0417f1d16cfd88859a2",
-      "commit": "4d532cbdfab65d51125ec3b0755013da69f6ba4d",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/4d532cbdfab65d51125ec3b0755013da69f6ba4d/experiments/e3/STOP-2026-09-06.md",
+      "commit": "38a6c5f72453855e0caed5d720eca303a0c6723e",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/38a6c5f72453855e0caed5d720eca303a0c6723e/experiments/e3/STOP-2026-09-06.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -157,13 +157,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "c800c77d7e6435bf",
+    "id": "4ef99d8380d0994f",
     "kind": "freeze",
     "source": {
       "path": "experiments/e3/freeze/sources.json",
       "sha256": "2a10f8310e47d0f7de9371adc0f14fe988c612170fe0836ac142cb25422547ed",
-      "commit": "1656a2b6ac670a2b56a6521828d23c50dd427bc1",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/1656a2b6ac670a2b56a6521828d23c50dd427bc1/experiments/e3/freeze/sources.json",
+      "commit": "383becb69eae38bae3edbcf052b2eae058d2de30",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/383becb69eae38bae3edbcf052b2eae058d2de30/experiments/e3/freeze/sources.json",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -172,13 +172,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "9a1938fdbd96ba4e",
+    "id": "d48a2ffbf2e158ae",
     "kind": "experiment",
     "source": {
       "path": "experiments/e3b/PREREG.md",
       "sha256": "c82f51baf93adec55f71fa2c92998c8c9167d3f3e52d00526341051455e291b6",
-      "commit": "b99133f7a2aa714e933a11561472b959b95bd067",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/b99133f7a2aa714e933a11561472b959b95bd067/experiments/e3b/PREREG.md",
+      "commit": "37a0fb0c8f233718676d761d34f39eef9a88b4fa",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/37a0fb0c8f233718676d761d34f39eef9a88b4fa/experiments/e3b/PREREG.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -187,13 +187,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "78141d44f4e24665",
+    "id": "b650aefa5a4f2ef4",
     "kind": "result",
     "source": {
       "path": "experiments/e3b/RESULT.md",
       "sha256": "8a72bd5eb9ddbdf25dfceae9d4bc89dafdd39aa8abae1ae9a7bcddf3fd27d987",
-      "commit": "f3a6a1e1c23cf99e9732858635b3247ee0e5c489",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/f3a6a1e1c23cf99e9732858635b3247ee0e5c489/experiments/e3b/RESULT.md",
+      "commit": "0ad89fdfac2b0ccaeebad289c1f104a8aa08b628",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/0ad89fdfac2b0ccaeebad289c1f104a8aa08b628/experiments/e3b/RESULT.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -202,13 +202,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "f70fc354de4218e5",
+    "id": "0aecd0592b532684",
     "kind": "freeze",
     "source": {
       "path": "experiments/e3b/freeze/sources.json",
       "sha256": "f820900e62560b6b73c8b097727e82a8659b5a2dfba967044a8cf727a0d8a18c",
-      "commit": "afdb6a98665da06b283f493d243cc084b80ee8bc",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/afdb6a98665da06b283f493d243cc084b80ee8bc/experiments/e3b/freeze/sources.json",
+      "commit": "c6b72a9b1b17617e127ce593e6bda887deb0fc8c",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/c6b72a9b1b17617e127ce593e6bda887deb0fc8c/experiments/e3b/freeze/sources.json",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -217,13 +217,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "87d39f2f834a0532",
+    "id": "bcbfe05d712cb108",
     "kind": "correction",
     "source": {
       "path": "experiments/e6/CORRECTION-2026-09-10.md",
       "sha256": "710fe3ff32dae7769407e9c0bd4b9905e26c1ae7384246f7da9f6881bd4269f9",
-      "commit": "48e98e44be87497bcd0c4c650e8123efde98c625",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/48e98e44be87497bcd0c4c650e8123efde98c625/experiments/e6/CORRECTION-2026-09-10.md",
+      "commit": "a06c8fe91509d7f17319c77a186d941ddf27d9d7",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/a06c8fe91509d7f17319c77a186d941ddf27d9d7/experiments/e6/CORRECTION-2026-09-10.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -232,13 +232,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "59cf62ae29a88b68",
+    "id": "08fda3cdf49bbf72",
     "kind": "result",
     "source": {
       "path": "experiments/e6/RESULT.md",
       "sha256": "dc753f14ab617e0523c14cca77d38ad3e158c14ac3cbaafa745058e6f45dc89f",
-      "commit": "48e98e44be87497bcd0c4c650e8123efde98c625",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/48e98e44be87497bcd0c4c650e8123efde98c625/experiments/e6/RESULT.md",
+      "commit": "a06c8fe91509d7f17319c77a186d941ddf27d9d7",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/a06c8fe91509d7f17319c77a186d941ddf27d9d7/experiments/e6/RESULT.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -247,13 +247,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "313c0259b92fa7b7",
+    "id": "543b954aea2104ed",
     "kind": "freeze",
     "source": {
       "path": "experiments/e6/freeze/sources.json",
       "sha256": "ad4568cb1df854c2a7b5d892edb37206ae5a075968fe171c73b715f0c90f3236",
-      "commit": "6728545d77132da418f43a1ad3f697ac81ab7548",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/6728545d77132da418f43a1ad3f697ac81ab7548/experiments/e6/freeze/sources.json",
+      "commit": "15430dec55c29d5e16d30421553856a674c4315b",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/15430dec55c29d5e16d30421553856a674c4315b/experiments/e6/freeze/sources.json",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -262,13 +262,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "541d4c47678de2ed",
+    "id": "06f0cf56ebeb9d95",
     "kind": "experiment",
     "source": {
       "path": "experiments/e7/PREREG.md",
       "sha256": "7cd86f323acc1133cf87051feb5158bc0b287017542eeff20a9676bc26f23f42",
-      "commit": "da102bc6271b1a8212f81f8055fa71b0e92199a7",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/da102bc6271b1a8212f81f8055fa71b0e92199a7/experiments/e7/PREREG.md",
+      "commit": "cbc2b253ac0cbb9b5d741ba110f528ca1efeab0c",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/cbc2b253ac0cbb9b5d741ba110f528ca1efeab0c/experiments/e7/PREREG.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -277,13 +277,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "8ca897c6edd8a231",
+    "id": "8657d025475a75a8",
     "kind": "result",
     "source": {
       "path": "experiments/e7/RESULT.md",
       "sha256": "962a17ad6eac4ed193cda73c114fa5cfa6517737021b913445f2a03190e1e12e",
-      "commit": "5b5ff8d6cb26479d363987413da53ad78130eaa9",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/5b5ff8d6cb26479d363987413da53ad78130eaa9/experiments/e7/RESULT.md",
+      "commit": "b461bf1b036e8b2ded4f974eaa377c30ab49588b",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/b461bf1b036e8b2ded4f974eaa377c30ab49588b/experiments/e7/RESULT.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -292,13 +292,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "683bc4e2d438054f",
+    "id": "44993ac04eadb9b6",
     "kind": "correction",
     "source": {
       "path": "experiments/e7b/CORRECTION-2026-09-10.md",
       "sha256": "61c3c978bd57a821a787e96bd64afb865acc97ecb19503e69353feb55bb62c04",
-      "commit": "48e98e44be87497bcd0c4c650e8123efde98c625",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/48e98e44be87497bcd0c4c650e8123efde98c625/experiments/e7b/CORRECTION-2026-09-10.md",
+      "commit": "a06c8fe91509d7f17319c77a186d941ddf27d9d7",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/a06c8fe91509d7f17319c77a186d941ddf27d9d7/experiments/e7b/CORRECTION-2026-09-10.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -307,13 +307,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "81db938a78de3ff1",
+    "id": "c2a4391c59320d89",
     "kind": "experiment",
     "source": {
       "path": "experiments/e7b/PREREG.md",
       "sha256": "9d97f550daa0199e5bce72358761595e5da5ee976e3edf450ad4592559076ffc",
-      "commit": "f646e136e16db428e72094167bc30040b2c9fcc7",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/f646e136e16db428e72094167bc30040b2c9fcc7/experiments/e7b/PREREG.md",
+      "commit": "bcfbd5c06aa617028a9b08c8068e518f2c4f6a7d",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/bcfbd5c06aa617028a9b08c8068e518f2c4f6a7d/experiments/e7b/PREREG.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -322,13 +322,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "385ed2c68757f7b5",
+    "id": "8edbffb86686e2c8",
     "kind": "result",
     "source": {
       "path": "experiments/e7b/RESULT.md",
       "sha256": "d932e5dca1877a1d0ef9081464d2d47744178b36c62e21ef22794c77ff86bbf0",
-      "commit": "48e98e44be87497bcd0c4c650e8123efde98c625",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/48e98e44be87497bcd0c4c650e8123efde98c625/experiments/e7b/RESULT.md",
+      "commit": "a06c8fe91509d7f17319c77a186d941ddf27d9d7",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/a06c8fe91509d7f17319c77a186d941ddf27d9d7/experiments/e7b/RESULT.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -337,13 +337,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "4e6d82f89345e881",
+    "id": "98accad63d6eb1da",
     "kind": "experiment",
     "source": {
       "path": "experiments/e8/PREREG.md",
       "sha256": "6e5b6206fed2e876a80f7191cc8f9a0acc5545faabef448a7198d4776c58f5f1",
-      "commit": "ac2492b843765cc69eff9b198a15edc50496c36b",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/ac2492b843765cc69eff9b198a15edc50496c36b/experiments/e8/PREREG.md",
+      "commit": "7cad0723958d7777a4f959b0d00b42e5079742a3",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/7cad0723958d7777a4f959b0d00b42e5079742a3/experiments/e8/PREREG.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -352,13 +352,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "78e8d0eca4e1d811",
+    "id": "cf6ae72de9820bf2",
     "kind": "freeze",
     "source": {
       "path": "experiments/e8/freeze/scouting.json",
       "sha256": "75187d65b866ce3be54288f2b8398d3767bd243a3df02213b5bb6999804b6fa8",
-      "commit": "ac2492b843765cc69eff9b198a15edc50496c36b",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/ac2492b843765cc69eff9b198a15edc50496c36b/experiments/e8/freeze/scouting.json",
+      "commit": "7cad0723958d7777a4f959b0d00b42e5079742a3",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/7cad0723958d7777a4f959b0d00b42e5079742a3/experiments/e8/freeze/scouting.json",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -367,13 +367,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "f671f973837e07ae",
+    "id": "fc4d05f5dc13a586",
     "kind": "freeze",
     "source": {
       "path": "experiments/e8/freeze/sources.json",
       "sha256": "adc8e28cd53ca1a97c623502a92ee68a3bd4cc048e8f3ac0ab3825b921c0ff66",
-      "commit": "0ae1f21d1ac93a5fae68c607504db12e5055a3fb",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/0ae1f21d1ac93a5fae68c607504db12e5055a3fb/experiments/e8/freeze/sources.json",
+      "commit": "bb848b99c6ddcf7f280309cc86d9a318e8ff6b9a",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/bb848b99c6ddcf7f280309cc86d9a318e8ff6b9a/experiments/e8/freeze/sources.json",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -382,13 +382,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "0061712f99598b45",
+    "id": "2ae8cf3885a14e8f",
     "kind": "experiment",
     "source": {
       "path": "experiments/e9/PREREG.md",
       "sha256": "171f9ebfff2cd195c6b1e3907f12993be2f02154a541d0e2318bd9c19e975f10",
-      "commit": "6ac65de910b264464c4c9fdcf9f8d5e3e217eeda",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/6ac65de910b264464c4c9fdcf9f8d5e3e217eeda/experiments/e9/PREREG.md",
+      "commit": "186967fa6b32fe0e3d5ff7883621095431e823ba",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/186967fa6b32fe0e3d5ff7883621095431e823ba/experiments/e9/PREREG.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -397,13 +397,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "2952cf16670588a9",
+    "id": "f6fb06f211cbc7d4",
     "kind": "result",
     "source": {
       "path": "experiments/e9/RESULT.md",
       "sha256": "e7ff687745a10f905c84fad1afacb545ba6f0fab501b20595be38d275add9789",
-      "commit": "0fb55c106a06e18e94ccc81b14500cf7204a6618",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/0fb55c106a06e18e94ccc81b14500cf7204a6618/experiments/e9/RESULT.md",
+      "commit": "7601082a75c5cf7fc8c64efad465da4730feebf7",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/7601082a75c5cf7fc8c64efad465da4730feebf7/experiments/e9/RESULT.md",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -412,13 +412,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "cc28623703b5901c",
+    "id": "6100e63a002b0123",
     "kind": "freeze",
     "source": {
       "path": "experiments/e9/freeze/freeze.json",
       "sha256": "7823904703a406840c9cba37dba40942bc065a9c4d1c06b89a6e70c12ce416a5",
-      "commit": "6ac65de910b264464c4c9fdcf9f8d5e3e217eeda",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/6ac65de910b264464c4c9fdcf9f8d5e3e217eeda/experiments/e9/freeze/freeze.json",
+      "commit": "186967fa6b32fe0e3d5ff7883621095431e823ba",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/186967fa6b32fe0e3d5ff7883621095431e823ba/experiments/e9/freeze/freeze.json",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -427,13 +427,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "9e4267a49c8aecbe",
+    "id": "87228096400954c5",
     "kind": "freeze",
     "source": {
       "path": "experiments/e9/freeze/protocol.json",
       "sha256": "ae51fb1df5a45e6414a53fe61663c25140ef56e2c5c4e082b0d3f67bc432d703",
-      "commit": "b40574267a61fc6b75db88b7ee64bb1d7f75961c",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/b40574267a61fc6b75db88b7ee64bb1d7f75961c/experiments/e9/freeze/protocol.json",
+      "commit": "a5facbd2611a1151d83831c8cadb0ff4bc7bbb05",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/a5facbd2611a1151d83831c8cadb0ff4bc7bbb05/experiments/e9/freeze/protocol.json",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -442,13 +442,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "33a03b89e2a60cdc",
+    "id": "282c31f801faace4",
     "kind": "freeze",
     "source": {
       "path": "experiments/e9/freeze/sources.json",
       "sha256": "f8fb045ae627388cc4ea7f336198fb773cc58bbc930a97977bcacfe6a6da5e2b",
-      "commit": "6ac65de910b264464c4c9fdcf9f8d5e3e217eeda",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/6ac65de910b264464c4c9fdcf9f8d5e3e217eeda/experiments/e9/freeze/sources.json",
+      "commit": "186967fa6b32fe0e3d5ff7883621095431e823ba",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/186967fa6b32fe0e3d5ff7883621095431e823ba/experiments/e9/freeze/sources.json",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -457,13 +457,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "972e86d5defa6b73",
+    "id": "4c380be5880d7850",
     "kind": "film",
     "source": {
       "path": "films/leave-one-out/manifest.yaml",
       "sha256": "9ad8247f8f26254fe560d420e80b08f09513fe50056cbb4ef433da227eebccf8",
-      "commit": "2949acd763693c5446ed3a54a6d1644f2af4be51",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/2949acd763693c5446ed3a54a6d1644f2af4be51/films/leave-one-out/manifest.yaml",
+      "commit": "0ed5f62ad1be37cc684f61b35b7df8ecc952768d",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/0ed5f62ad1be37cc684f61b35b7df8ecc952768d/films/leave-one-out/manifest.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -472,13 +472,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "f7fbbfd7fb0dd029",
+    "id": "6b2065c2739dccb1",
     "kind": "film",
     "source": {
       "path": "films/parity-cube/manifest.yaml",
-      "sha256": "bbf33a6a013d13de0dc35535cd0c9c2a111383f6010de6f66f08c994ff884a12",
-      "commit": "2949acd763693c5446ed3a54a6d1644f2af4be51",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/2949acd763693c5446ed3a54a6d1644f2af4be51/films/parity-cube/manifest.yaml",
+      "sha256": "b471d3c7145450bb6ade9998ea2a6a98dbf887f3b1549ffdd4fe2be869ab3982",
+      "commit": "fe3bd36e1eddd60bb170d094bb49fde2adf003ff",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/fe3bd36e1eddd60bb170d094bb49fde2adf003ff/films/parity-cube/manifest.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -487,13 +487,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "df990db094b29722",
+    "id": "8922b5e56f7d8c29",
     "kind": "film",
     "source": {
       "path": "films/same-scores-different-worlds/manifest.yaml",
-      "sha256": "a289640c746bd81fa535af6dcea678ef26cdca3162fd9564b257724f2f7ede9c",
-      "commit": "2949acd763693c5446ed3a54a6d1644f2af4be51",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/2949acd763693c5446ed3a54a6d1644f2af4be51/films/same-scores-different-worlds/manifest.yaml",
+      "sha256": "d6f626c6e25b33ea7879bfb17ca4fda75581c8684d22aa2ddeb1e85762a52a88",
+      "commit": "fe3bd36e1eddd60bb170d094bb49fde2adf003ff",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/fe3bd36e1eddd60bb170d094bb49fde2adf003ff/films/same-scores-different-worlds/manifest.yaml",
       "binding": "committed"
     },
     "draft_ids": [
@@ -504,13 +504,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "5ff22781da6691b5",
+    "id": "5ab24adf1b3e443f",
     "kind": "film",
     "source": {
       "path": "films/same-scores__social-square/manifest.yaml",
-      "sha256": "b28287943366ac12b381e230044fbd02219884270a4b91199f2604fc4f0d8039",
-      "commit": "2949acd763693c5446ed3a54a6d1644f2af4be51",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/2949acd763693c5446ed3a54a6d1644f2af4be51/films/same-scores__social-square/manifest.yaml",
+      "sha256": "389acb09be8cc5349fc5c9a78df199e529dab6fa018928ecd9912f53cd0de81c",
+      "commit": "fe3bd36e1eddd60bb170d094bb49fde2adf003ff",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/fe3bd36e1eddd60bb170d094bb49fde2adf003ff/films/same-scores__social-square/manifest.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -519,13 +519,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "77cc520b6357dc04",
+    "id": "f099fca5e1bb2ab2",
     "kind": "film",
     "source": {
       "path": "films/the-correction-invitation/manifest.yaml",
       "sha256": "ceab3faa1611eaa75457a06eead06754709066a102e5c222a29d9deb547989f5",
-      "commit": "2949acd763693c5446ed3a54a6d1644f2af4be51",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/2949acd763693c5446ed3a54a6d1644f2af4be51/films/the-correction-invitation/manifest.yaml",
+      "commit": "0ed5f62ad1be37cc684f61b35b7df8ecc952768d",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/0ed5f62ad1be37cc684f61b35b7df8ecc952768d/films/the-correction-invitation/manifest.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -534,13 +534,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "529ef45f7329d9d1",
+    "id": "5970eb954a23fd39",
     "kind": "film",
     "source": {
       "path": "films/the-falsifier-that-fired/manifest.yaml",
       "sha256": "2c664c95452e28363037de73f4b0338664794059e918d161a2fef7ca84c892e1",
-      "commit": "2949acd763693c5446ed3a54a6d1644f2af4be51",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/2949acd763693c5446ed3a54a6d1644f2af4be51/films/the-falsifier-that-fired/manifest.yaml",
+      "commit": "0ed5f62ad1be37cc684f61b35b7df8ecc952768d",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/0ed5f62ad1be37cc684f61b35b7df8ecc952768d/films/the-falsifier-that-fired/manifest.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -549,13 +549,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "0f00ecdc0b5a8a2e",
+    "id": "9a6be870dbdada13",
     "kind": "film",
     "source": {
       "path": "films/the-missing-column-census/manifest.yaml",
       "sha256": "b48ba2b47bee739eb884a6751a67de521a451605f42d952feeb6c9858a14aef7",
-      "commit": "5797caf73fcd7b7c5819cd97466413419ec980ac",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/5797caf73fcd7b7c5819cd97466413419ec980ac/films/the-missing-column-census/manifest.yaml",
+      "commit": "280cd12f54793f01541e79847ed96796f312703f",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/280cd12f54793f01541e79847ed96796f312703f/films/the-missing-column-census/manifest.yaml",
       "binding": "committed"
     },
     "draft_ids": [
@@ -566,13 +566,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "28746d5a6456e224",
+    "id": "d20eaf7cacf4d904",
     "kind": "film",
     "source": {
       "path": "films/the-missing-column-trailer/manifest.yaml",
-      "sha256": "c8d3abe3008d6edd5a0773c488b1db4d5763d71e04af8cc034d9dbd3bfb37d56",
-      "commit": "2949acd763693c5446ed3a54a6d1644f2af4be51",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/2949acd763693c5446ed3a54a6d1644f2af4be51/films/the-missing-column-trailer/manifest.yaml",
+      "sha256": "3a42d54dd46ef4b4fdcf964d8c22d0fd95c22dde757d17c44f91aae5508b79d0",
+      "commit": "fe3bd36e1eddd60bb170d094bb49fde2adf003ff",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/fe3bd36e1eddd60bb170d094bb49fde2adf003ff/films/the-missing-column-trailer/manifest.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -581,13 +581,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "ce963e4a23435ddc",
+    "id": "d6f0a641cabf64a5",
     "kind": "film",
     "source": {
       "path": "films/the-multiplication/manifest.yaml",
-      "sha256": "fd6aeee56e9335eb6658e4e520142eaacfc85049ad178d44f32128cf70b3ba77",
-      "commit": "2949acd763693c5446ed3a54a6d1644f2af4be51",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/2949acd763693c5446ed3a54a6d1644f2af4be51/films/the-multiplication/manifest.yaml",
+      "sha256": "2b5f54005eb4b823ca750288248d17d2d6b7fafb12a22dd9776788ee092192e6",
+      "commit": "fe3bd36e1eddd60bb170d094bb49fde2adf003ff",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/fe3bd36e1eddd60bb170d094bb49fde2adf003ff/films/the-multiplication/manifest.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -596,13 +596,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "f42bea43890b8a24",
+    "id": "f6788b3defb300d2",
     "kind": "film",
     "source": {
       "path": "films/the-stack/manifest.yaml",
-      "sha256": "f81ae5c045665327da9e9bf8469e56d9f808820f81f422ccab731e87311bebe0",
-      "commit": "2949acd763693c5446ed3a54a6d1644f2af4be51",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/2949acd763693c5446ed3a54a6d1644f2af4be51/films/the-stack/manifest.yaml",
+      "sha256": "99a641c72049138ef9a18f779114c2d636fbed722de98f968de417c4dfc5f4ae",
+      "commit": "fe3bd36e1eddd60bb170d094bb49fde2adf003ff",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/fe3bd36e1eddd60bb170d094bb49fde2adf003ff/films/the-stack/manifest.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
@@ -611,13 +611,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "3e25b662dbfb3116",
+    "id": "5c69b35d015a2821",
     "kind": "film",
     "source": {
       "path": "films/thirteen-worlds/manifest.yaml",
       "sha256": "06b98c7ba3f8fb2e99648baead4fbbae555a91e709e925c3ddbfa2bfe13c8cf6",
-      "commit": "2949acd763693c5446ed3a54a6d1644f2af4be51",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/2949acd763693c5446ed3a54a6d1644f2af4be51/films/thirteen-worlds/manifest.yaml",
+      "commit": "0ed5f62ad1be37cc684f61b35b7df8ecc952768d",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/0ed5f62ad1be37cc684f61b35b7df8ecc952768d/films/thirteen-worlds/manifest.yaml",
       "binding": "committed"
     },
     "draft_ids": [
@@ -628,13 +628,13 @@
     "novelty": "snapshot; not asserted newly published"
   },
   {
-    "id": "f7ab256865c4ffda",
+    "id": "09d5d40567c310a3",
     "kind": "film",
     "source": {
       "path": "films/what-the-seal-proves/manifest.yaml",
       "sha256": "3b8546251e488d13bcc63623a51c4e8da82dac7a19c0fc4204a733d1d00cb056",
-      "commit": "2949acd763693c5446ed3a54a6d1644f2af4be51",
-      "url": "https://github.com/Cubits11/cubits11.github.io/blob/2949acd763693c5446ed3a54a6d1644f2af4be51/films/what-the-seal-proves/manifest.yaml",
+      "commit": "0ed5f62ad1be37cc684f61b35b7df8ecc952768d",
+      "url": "https://github.com/Cubits11/cubits11.github.io/blob/0ed5f62ad1be37cc684f61b35b7df8ecc952768d/films/what-the-seal-proves/manifest.yaml",
       "binding": "committed"
     },
     "draft_ids": [],
