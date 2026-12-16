@@ -18,7 +18,7 @@ from pathlib import Path
 from verification_manifest import CHECKS, validate_manifest
 
 ROOT = Path(__file__).resolve().parent.parent
-BASELINE = "eb5423a0b9f5808dea57acfcc865074208a83085"
+BASELINE = "41b65cad62fa7a2ef435a4a3c2b952dcba556f15"
 WORKFLOW = ROOT / ".github" / "workflows" / "verify.yml"
 
 

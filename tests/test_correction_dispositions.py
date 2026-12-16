@@ -5,6 +5,7 @@ import yaml
 ROOT=Path(__file__).resolve().parent.parent
 sys.path.insert(0,str(ROOT/'scripts'))
 import distribute
+import history_map
 
 class Corrections(unittest.TestCase):
     def test_frozen_bytes_are_unchanged(self):
@@ -15,7 +16,7 @@ class Corrections(unittest.TestCase):
         m=json.loads((ROOT/'corrections/records/2026-09-10-preserved-inputs.json').read_text())
         for e in ('e6','e7b'):
             p=f'experiments/{e}/RESULT.md'
-            old=subprocess.check_output(['git','show',m['baseline_commit']+':'+p],cwd=ROOT).decode()
+            old=subprocess.check_output(['git','show',history_map.resolve_sha(m['baseline_commit'])+':'+p],cwd=ROOT).decode()
             current=(ROOT/p).read_text()
             self.assertTrue(current.startswith('> **Correction recorded'))
             self.assertTrue(current.endswith(old))

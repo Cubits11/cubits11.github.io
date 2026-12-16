@@ -12,6 +12,9 @@ import statistics
 import subprocess
 import sys
 from urllib.parse import urlencode, urlsplit, urlunsplit
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import history_map  # noqa: E402
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -174,7 +177,7 @@ def verify(posts, *, allow_pending=False):
                 if allow_pending and s['binding'] == 'pending_commit' and pin(s['path'])['sha256'] == s['sha256']:
                     continue
                 raise ValueError('Draft source awaits commit')
-            if subprocess.check_output(['git', 'show', s['commit'] + ':' + s['path']], cwd=ROOT) != (ROOT / s['path']).read_bytes():
+            if subprocess.check_output(['git', 'show', history_map.resolve_sha(s['commit']) + ':' + s['path']], cwd=ROOT) != (ROOT / s['path']).read_bytes():
                 raise ValueError('Source differs from committed provenance')
         if any(sum(1 if ord(c) < 0x1100 else 2 for c in t) > 280 for t in p['posts']):
             raise ValueError('Post too long')

@@ -62,7 +62,7 @@ evidence:
     value: [0.0, 0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.09, 0.1]
   - fact: CC-001.support_commit
     kind: REGISTRY
-    value: 167aa1ee514ee3d797ed9be2c60120d0c1db71f6
+    value: 815912a22cb180dc924a870e306cdcd52d3fbd59
   # the exit route to experiment B names three registered BELLS numbers
   - fact: MC-003.identified_set_size
     kind: PROVED

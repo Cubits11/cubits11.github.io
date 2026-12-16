@@ -109,6 +109,7 @@ CHECKS: tuple[tuple[str, ...], ...] = (
     ("prepared joint reporters", "contrib/test_joint_reporters.py"),
     ("attribution to Cubits11", "scripts/verify_attribution.py"),
     ("attribution fixtures", "scripts/verify_attribution.py", "--test"),
+    ("history map: rewritten commits resolve one-to-one", "scripts/history_map.py", "--check"),
 )
 
 

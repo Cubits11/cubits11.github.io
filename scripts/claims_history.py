@@ -58,11 +58,15 @@ import copy
 import datetime as dt
 import hashlib
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
 
 import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import history_map  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CLAIMS = ROOT / "claims.yaml"
@@ -126,6 +130,9 @@ class GitUnavailable(Exception):
 
 
 def git(*args: str) -> str:
+    # Pre-rewrite SHAs recorded in this kernel resolve through
+    # metrics/history_map.json (owner rewrite of 2026-12-15, trees unchanged).
+    args = tuple(history_map.resolve(a) for a in args)
     r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
     if r.returncode:
         raise GitUnavailable(" ".join(args) + ": " + r.stderr.strip()[:200])
@@ -154,6 +161,7 @@ def history_at(rev: str) -> dict | None:
 
 
 def is_ancestor(a: str, b: str) -> bool:
+    a, b = history_map.resolve(a), history_map.resolve(b)
     r = subprocess.run(["git", "merge-base", "--is-ancestor", a, b], cwd=ROOT, capture_output=True, text=True)
     if r.returncode in (0, 1):
         return r.returncode == 0
@@ -654,7 +662,7 @@ def cmd_reconstruct(check: bool = False) -> int:
         print(f"UNDETERMINED  git history unavailable ({exc})")
         return 2
     hist = yaml.safe_load(HISTORY.read_text()) if HISTORY.exists() else None
-    retro = {(e["claim_id"], next(r[4:] for r in e["evidence_refs"] if r.startswith("git:")))
+    retro = {(e["claim_id"], history_map.resolve_sha(next(r[4:] for r in e["evidence_refs"] if r.startswith("git:"))))
              : e for e in (hist or {}).get("entries", []) if e.get("provenance_class") == "RETROSPECTIVE_RECONSTRUCTION"}
     # A contemporaneous transition declared through `append` covers its own event.
     # It is matched on the before/after digests, not on a commit sha: the entry
@@ -690,7 +698,9 @@ def cmd_reconstruct(check: bool = False) -> int:
         if rc.get("preexisting_transition_count") != len(transitions) or rc.get("strict_scar_eligible_count") != len(strict):
             print(f"FAIL  claims_history.yaml states counts {rc.get('preexisting_transition_count')}/{rc.get('strict_scar_eligible_count')}; recomputed {len(transitions)}/{len(strict)}")
             failures += 1
-        if sorted(rc.get("qualifying_transition_locators") or []) != sorted(strict):
+        stored = [re.sub(r"@([0-9a-f]{12})", lambda m: "@" + history_map.resolve_sha(m.group(1))[:12], s)
+                  for s in rc.get("qualifying_transition_locators") or []]
+        if sorted(stored) != sorted(strict):
             print("FAIL  claims_history.yaml qualifying_transition_locators differ from the recomputed set")
             failures += 1
     if check:

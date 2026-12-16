@@ -182,12 +182,12 @@
       "fw:warrantExpires": "2026-12-22",
       "fw:evidentialStatus": "supported_within_scope",
       "fw:supportUrl": {
-        "@id": "https://github.com/Cubits11/cc-framework/commit/167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
+        "@id": "https://github.com/Cubits11/cc-framework/commit/815912a22cb180dc924a870e306cdcd52d3fbd59"
       },
       "fw:supportBinding": {
-        "@id": "https://github.com/Cubits11/cc-framework/commit/167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
+        "@id": "https://github.com/Cubits11/cc-framework/commit/815912a22cb180dc924a870e306cdcd52d3fbd59"
       },
-      "fw:boundRevision": "167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
+      "fw:boundRevision": "815912a22cb180dc924a870e306cdcd52d3fbd59"
     },
     {
       "@context": [
@@ -291,12 +291,12 @@
       "fw:warrantExpires": "2026-12-22",
       "fw:evidentialStatus": "supported_within_scope",
       "fw:supportUrl": {
-        "@id": "https://github.com/Cubits11/cc-framework/blob/3e22c39df70d419e840529d87311974e9e544f54/docs/claims/CLAIM_BOUNDARY_MANIFEST.md"
+        "@id": "https://github.com/Cubits11/cc-framework/blob/5324f798dae63e8891c794eda4c487f66321b4ce/docs/claims/CLAIM_BOUNDARY_MANIFEST.md"
       },
       "fw:supportBinding": {
-        "@id": "https://github.com/Cubits11/cc-framework/blob/3e22c39df70d419e840529d87311974e9e544f54/docs/claims/CLAIM_BOUNDARY_MANIFEST.md"
+        "@id": "https://github.com/Cubits11/cc-framework/blob/5324f798dae63e8891c794eda4c487f66321b4ce/docs/claims/CLAIM_BOUNDARY_MANIFEST.md"
       },
-      "fw:boundRevision": "3e22c39df70d419e840529d87311974e9e544f54"
+      "fw:boundRevision": "5324f798dae63e8891c794eda4c487f66321b4ce"
     },
     {
       "@context": [
@@ -402,12 +402,12 @@
       "fw:warrantExpires": "2026-12-22",
       "fw:evidentialStatus": "supported_within_scope",
       "fw:supportUrl": {
-        "@id": "https://github.com/Cubits11/cc-framework/blob/ee61a710243c74ec49d5896167d0913327e6b5d3/docs/research/E1_DEPENDENCE_EVIDENCE_STUDY.md"
+        "@id": "https://github.com/Cubits11/cc-framework/blob/f0192897fe5c4d1539786c3edee0ff4d916884b7/docs/research/E1_DEPENDENCE_EVIDENCE_STUDY.md"
       },
       "fw:supportBinding": {
-        "@id": "https://github.com/Cubits11/cc-framework/blob/ee61a710243c74ec49d5896167d0913327e6b5d3/docs/research/E1_DEPENDENCE_EVIDENCE_STUDY.md"
+        "@id": "https://github.com/Cubits11/cc-framework/blob/f0192897fe5c4d1539786c3edee0ff4d916884b7/docs/research/E1_DEPENDENCE_EVIDENCE_STUDY.md"
       },
-      "fw:boundRevision": "ee61a710243c74ec49d5896167d0913327e6b5d3"
+      "fw:boundRevision": "f0192897fe5c4d1539786c3edee0ff4d916884b7"
     },
     {
       "@context": [
@@ -512,12 +512,12 @@
       "fw:warrantExpires": "2026-12-22",
       "fw:evidentialStatus": "supported_within_scope",
       "fw:supportUrl": {
-        "@id": "https://github.com/Cubits11/cc-framework/commit/167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
+        "@id": "https://github.com/Cubits11/cc-framework/commit/815912a22cb180dc924a870e306cdcd52d3fbd59"
       },
       "fw:supportBinding": {
-        "@id": "https://github.com/Cubits11/cc-framework/commit/167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
+        "@id": "https://github.com/Cubits11/cc-framework/commit/815912a22cb180dc924a870e306cdcd52d3fbd59"
       },
-      "fw:boundRevision": "167aa1ee514ee3d797ed9be2c60120d0c1db71f6"
+      "fw:boundRevision": "815912a22cb180dc924a870e306cdcd52d3fbd59"
     },
     {
       "@context": [
@@ -624,12 +624,12 @@
       "fw:warrantExpires": "2026-12-22",
       "fw:evidentialStatus": "supported_within_scope",
       "fw:supportUrl": {
-        "@id": "https://github.com/Cubits11/cc-framework/blob/0b9450251b6988fa23d8e6e4fb556a08b05e652e/docs/research/E2_MEASUREMENT_CONTRACT.md"
+        "@id": "https://github.com/Cubits11/cc-framework/blob/33c966a03de4624913e18d0f5c5e2791b8f30266/docs/research/E2_MEASUREMENT_CONTRACT.md"
       },
       "fw:supportBinding": {
-        "@id": "https://github.com/Cubits11/cc-framework/blob/0b9450251b6988fa23d8e6e4fb556a08b05e652e/docs/research/E2_MEASUREMENT_CONTRACT.md"
+        "@id": "https://github.com/Cubits11/cc-framework/blob/33c966a03de4624913e18d0f5c5e2791b8f30266/docs/research/E2_MEASUREMENT_CONTRACT.md"
       },
-      "fw:boundRevision": "0b9450251b6988fa23d8e6e4fb556a08b05e652e"
+      "fw:boundRevision": "33c966a03de4624913e18d0f5c5e2791b8f30266"
     },
     {
       "@context": [
@@ -735,12 +735,12 @@
       "fw:warrantExpires": "2027-01-05",
       "fw:evidentialStatus": "supported_within_scope",
       "fw:supportUrl": {
-        "@id": "https://github.com/Cubits11/cc-framework/blob/e372a5b50c68b98a56f8f5c5a87a6d1ca8fca992/docs/research/E2_DRYRUN_FINDING.md"
+        "@id": "https://github.com/Cubits11/cc-framework/blob/6fe9f21505c50446438a9caa9092cfdb22697bb7/docs/research/E2_DRYRUN_FINDING.md"
       },
       "fw:supportBinding": {
-        "@id": "https://github.com/Cubits11/cc-framework/blob/e372a5b50c68b98a56f8f5c5a87a6d1ca8fca992/docs/research/E2_DRYRUN_FINDING.md"
+        "@id": "https://github.com/Cubits11/cc-framework/blob/6fe9f21505c50446438a9caa9092cfdb22697bb7/docs/research/E2_DRYRUN_FINDING.md"
       },
-      "fw:boundRevision": "e372a5b50c68b98a56f8f5c5a87a6d1ca8fca992"
+      "fw:boundRevision": "6fe9f21505c50446438a9caa9092cfdb22697bb7"
     },
     {
       "@context": [
@@ -1631,12 +1631,12 @@
       "fw:warrantExpires": "2027-02-21",
       "fw:evidentialStatus": "supported_within_scope",
       "fw:supportUrl": {
-        "@id": "https://github.com/Cubits11/ghost-visualizer/commit/2ce5a962404bfa94150567d22c8879e38ab9ea02"
+        "@id": "https://github.com/Cubits11/ghost-visualizer/commit/a9217a5eb6d4a542857d119b6adfaba053e8977a"
       },
       "fw:supportBinding": {
-        "@id": "https://github.com/Cubits11/ghost-visualizer/commit/2ce5a962404bfa94150567d22c8879e38ab9ea02"
+        "@id": "https://github.com/Cubits11/ghost-visualizer/commit/a9217a5eb6d4a542857d119b6adfaba053e8977a"
       },
-      "fw:boundRevision": "2ce5a962404bfa94150567d22c8879e38ab9ea02"
+      "fw:boundRevision": "a9217a5eb6d4a542857d119b6adfaba053e8977a"
     },
     {
       "@context": [
@@ -1741,12 +1741,12 @@
       "fw:warrantExpires": "2027-08-24",
       "fw:evidentialStatus": "supported_within_scope",
       "fw:supportUrl": {
-        "@id": "https://github.com/Cubits11/cc-framework/blob/75e90c2f1f84fa89562ed4fe46f137e0be236476/docs/theory/metric_taxonomy.md"
+        "@id": "https://github.com/Cubits11/cc-framework/blob/068d0143c03ba4d935f651f7c72a5fea084fe3f2/docs/theory/metric_taxonomy.md"
       },
       "fw:supportBinding": {
-        "@id": "https://github.com/Cubits11/cc-framework/blob/75e90c2f1f84fa89562ed4fe46f137e0be236476/docs/theory/metric_taxonomy.md"
+        "@id": "https://github.com/Cubits11/cc-framework/blob/068d0143c03ba4d935f651f7c72a5fea084fe3f2/docs/theory/metric_taxonomy.md"
       },
-      "fw:boundRevision": "75e90c2f1f84fa89562ed4fe46f137e0be236476"
+      "fw:boundRevision": "068d0143c03ba4d935f651f7c72a5fea084fe3f2"
     },
     {
       "@context": [
@@ -2532,12 +2532,12 @@
       "fw:warrantExpires": "2027-02-14",
       "fw:evidentialStatus": "supported_within_scope",
       "fw:supportUrl": {
-        "@id": "https://github.com/Cubits11/cubits11.github.io/blob/592ed515dc78acd4034a055024a64003e93d4172/experiments/e9/results/observations.jsonl"
+        "@id": "https://github.com/Cubits11/cubits11.github.io/blob/47ed2a20ab6704b899a993f14e7bb830a8224565/experiments/e9/results/observations.jsonl"
       },
       "fw:supportBinding": {
-        "@id": "https://github.com/Cubits11/cubits11.github.io/blob/592ed515dc78acd4034a055024a64003e93d4172/experiments/e9/results/observations.jsonl"
+        "@id": "https://github.com/Cubits11/cubits11.github.io/blob/47ed2a20ab6704b899a993f14e7bb830a8224565/experiments/e9/results/observations.jsonl"
       },
-      "fw:boundRevision": "592ed515dc78acd4034a055024a64003e93d4172"
+      "fw:boundRevision": "47ed2a20ab6704b899a993f14e7bb830a8224565"
     }
   ]
 }

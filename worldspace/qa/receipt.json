@@ -1,11 +1,11 @@
 {
  "instrument": "worldspace",
- "captured": "2026-09-02",
- "git_head": "30cf825968ed33488e5121c21d4f2209374968fd",
+ "captured": "2026-12-16",
+ "git_head": "ea8482a75e6eab179f7f8e07f338e5659cf5ab5d",
  "inputs": {
-  "worldspace/index.html": "b005bc0c68082323dfb29928238b5a340f061b7189d1723607ba2cad10004fc8",
+  "worldspace/index.html": "f77d15580888c51a0985ea03827afee2fa6b27af5226dae1a3e4d475a79cea2f",
   "worldspace/worldspace.js": "8a3d539b7ae001ffdfb714f9df36371681e188856f00d555d8733a1321569a51",
-  "worldspace/manifest.yaml": "3f8c8740d0c00de45f81e9bf5df0d74fca54dd1d16c096f4832b2b9e47ad1a17"
+  "worldspace/manifest.yaml": "a4dbac449792a92957bb06b2fb22ee7b3fe5d95845abdb833c43ebb45a6ee53f"
  },
  "captures": [
   {
@@ -2677,17 +2677,17 @@
  "performance": {
   "html_bytes": 57835,
   "js_bytes": 23106,
-  "total_transfer_bytes_local": 295025,
+  "total_transfer_bytes_local": 295027,
   "requests": 8,
   "font_files_loaded": 4,
   "new_font_files": 0,
   "third_party_requests": 0,
   "images_fetched_on_load": 0,
-  "first_contentful_paint_ms": 52,
-  "dom_content_loaded_ms": 33,
-  "wall_ms": 477
+  "first_contentful_paint_ms": 88,
+  "dom_content_loaded_ms": 64,
+  "wall_ms": 469
  },
  "console_errors": [],
  "page_errors": [],
- "wall_seconds": 72.5
+ "wall_seconds": 57.5
 }

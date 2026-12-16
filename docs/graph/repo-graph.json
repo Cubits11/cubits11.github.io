@@ -1381,6 +1381,20 @@
   },
   {
    "basis": "STATIC_REF",
+   "from": "scripts/history_map.py",
+   "inferred": true,
+   "rel": "reads",
+   "to": "history_map.json"
+  },
+  {
+   "basis": "STATIC_REF",
+   "from": "scripts/history_map.py",
+   "inferred": true,
+   "rel": "reads",
+   "to": "metrics/history_map.json"
+  },
+  {
+   "basis": "STATIC_REF",
    "from": "scripts/identification.py",
    "inferred": true,
    "rel": "reads",
@@ -2225,6 +2239,13 @@
    "inferred": true,
    "rel": "reads",
    "to": "scripts/generate_worldspace.py"
+  },
+  {
+   "basis": "STATIC_REF",
+   "from": "scripts/verification_manifest.py",
+   "inferred": true,
+   "rel": "reads",
+   "to": "scripts/history_map.py"
   },
   {
    "basis": "STATIC_REF",
@@ -4693,6 +4714,17 @@
    "to": "scripts/verify_attribution.py"
   },
   {
+   "args": [
+    "--check"
+   ],
+   "basis": "MANIFEST",
+   "check": "history map: rewritten commits resolve one-to-one",
+   "from": "scripts/verification_manifest.py",
+   "inferred": false,
+   "rel": "runs",
+   "to": "scripts/history_map.py"
+  },
+  {
    "basis": "PIN",
    "from": "MC-001",
    "holds": true,
@@ -5414,7 +5446,7 @@
    "detector": "D5",
    "edits_after_results": [
     {
-     "commit": "b405742",
+     "commit": "a5facbd",
      "file": "experiments/e9/freeze/protocol.json",
      "subject": "e9: admission, one pass"
     }
@@ -6109,6 +6141,13 @@
    "type": "script"
   },
   {
+   "has_check_mode": true,
+   "has_test_mode": false,
+   "id": "scripts/history_map.py",
+   "kind": "instrument",
+   "type": "script"
+  },
+  {
    "has_check_mode": false,
    "has_test_mode": true,
    "id": "scripts/identification.py",
@@ -6445,67 +6484,67 @@
    "type": "script"
   },
   {
-   "checks": 90,
+   "checks": 91,
    "id": "scripts/verification_manifest.py",
    "type": "trunk"
   },
   {
    "consequence": "REJECT",
-   "days_left": 7,
+   "days_left": 6,
    "id": "CC-001",
    "last_reviewed": "2026-08-24",
    "review_due": "2026-12-22",
-   "support_url": "https://github.com/Cubits11/cc-framework/commit/167aa1ee514ee3d797ed9be2c60120d0c1db71f6",
+   "support_url": "https://github.com/Cubits11/cc-framework/commit/815912a22cb180dc924a870e306cdcd52d3fbd59",
    "type": "claim"
   },
   {
    "consequence": "REJECT",
-   "days_left": 7,
+   "days_left": 6,
    "id": "CC-002",
    "last_reviewed": "2026-08-24",
    "review_due": "2026-12-22",
-   "support_url": "https://github.com/Cubits11/cc-framework/blob/3e22c39df70d419e840529d87311974e9e544f54/docs/claims/CLAIM_BOUNDARY_MANIFEST.md",
+   "support_url": "https://github.com/Cubits11/cc-framework/blob/5324f798dae63e8891c794eda4c487f66321b4ce/docs/claims/CLAIM_BOUNDARY_MANIFEST.md",
    "type": "claim"
   },
   {
    "consequence": "REJECT",
-   "days_left": 7,
+   "days_left": 6,
    "id": "CC-003",
    "last_reviewed": "2026-08-24",
    "review_due": "2026-12-22",
-   "support_url": "https://github.com/Cubits11/cc-framework/blob/ee61a710243c74ec49d5896167d0913327e6b5d3/docs/research/E1_DEPENDENCE_EVIDENCE_STUDY.md",
+   "support_url": "https://github.com/Cubits11/cc-framework/blob/f0192897fe5c4d1539786c3edee0ff4d916884b7/docs/research/E1_DEPENDENCE_EVIDENCE_STUDY.md",
    "type": "claim"
   },
   {
    "consequence": "REJECT",
-   "days_left": 7,
+   "days_left": 6,
    "id": "CC-004",
    "last_reviewed": "2026-08-24",
    "review_due": "2026-12-22",
-   "support_url": "https://github.com/Cubits11/cc-framework/commit/167aa1ee514ee3d797ed9be2c60120d0c1db71f6",
+   "support_url": "https://github.com/Cubits11/cc-framework/commit/815912a22cb180dc924a870e306cdcd52d3fbd59",
    "type": "claim"
   },
   {
    "consequence": "NARROW",
-   "days_left": 7,
+   "days_left": 6,
    "id": "CC-005",
    "last_reviewed": "2026-08-24",
    "review_due": "2026-12-22",
-   "support_url": "https://github.com/Cubits11/cc-framework/blob/0b9450251b6988fa23d8e6e4fb556a08b05e652e/docs/research/E2_MEASUREMENT_CONTRACT.md",
+   "support_url": "https://github.com/Cubits11/cc-framework/blob/33c966a03de4624913e18d0f5c5e2791b8f30266/docs/research/E2_MEASUREMENT_CONTRACT.md",
    "type": "claim"
   },
   {
    "consequence": "REJECT",
-   "days_left": 21,
+   "days_left": 20,
    "id": "CC-006",
    "last_reviewed": "2026-09-07",
    "review_due": "2027-01-05",
-   "support_url": "https://github.com/Cubits11/cc-framework/blob/e372a5b50c68b98a56f8f5c5a87a6d1ca8fca992/docs/research/E2_DRYRUN_FINDING.md",
+   "support_url": "https://github.com/Cubits11/cc-framework/blob/6fe9f21505c50446438a9caa9092cfdb22697bb7/docs/research/E2_DRYRUN_FINDING.md",
    "type": "claim"
   },
   {
    "consequence": "REJECT",
-   "days_left": 30,
+   "days_left": 29,
    "id": "REL-001",
    "last_reviewed": "2026-12-15",
    "review_due": "2027-01-14",
@@ -6514,7 +6553,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 17,
+   "days_left": 16,
    "id": "MC-001",
    "last_reviewed": "2026-11-02",
    "review_due": "2027-01-01",
@@ -6523,7 +6562,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 17,
+   "days_left": 16,
    "id": "MC-002",
    "last_reviewed": "2026-11-02",
    "review_due": "2027-01-01",
@@ -6532,7 +6571,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 17,
+   "days_left": 16,
    "id": "MC-003",
    "last_reviewed": "2026-11-02",
    "review_due": "2027-01-01",
@@ -6541,7 +6580,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 17,
+   "days_left": 16,
    "id": "MC-004",
    "last_reviewed": "2026-11-02",
    "review_due": "2027-01-01",
@@ -6550,7 +6589,7 @@
   },
   {
    "consequence": "NARROW",
-   "days_left": 90,
+   "days_left": 89,
    "id": "AF-001",
    "last_reviewed": "2026-12-15",
    "review_due": "2027-03-15",
@@ -6559,7 +6598,7 @@
   },
   {
    "consequence": "NARROW",
-   "days_left": 7,
+   "days_left": 6,
    "id": "GA-001",
    "last_reviewed": "2026-08-24",
    "review_due": "2026-12-22",
@@ -6568,25 +6607,25 @@
   },
   {
    "consequence": "NARROW",
-   "days_left": 68,
+   "days_left": 67,
    "id": "GV-001",
    "last_reviewed": "2026-10-24",
    "review_due": "2027-02-21",
-   "support_url": "https://github.com/Cubits11/ghost-visualizer/commit/2ce5a962404bfa94150567d22c8879e38ab9ea02",
+   "support_url": "https://github.com/Cubits11/ghost-visualizer/commit/a9217a5eb6d4a542857d119b6adfaba053e8977a",
    "type": "claim"
   },
   {
    "consequence": "NARROW",
-   "days_left": 252,
+   "days_left": 251,
    "id": "GCE-001",
    "last_reviewed": "2026-08-24",
    "review_due": "2027-08-24",
-   "support_url": "https://github.com/Cubits11/cc-framework/blob/75e90c2f1f84fa89562ed4fe46f137e0be236476/docs/theory/metric_taxonomy.md",
+   "support_url": "https://github.com/Cubits11/cc-framework/blob/068d0143c03ba4d935f651f7c72a5fea084fe3f2/docs/theory/metric_taxonomy.md",
    "type": "claim"
   },
   {
    "consequence": "NARROW",
-   "days_left": 14,
+   "days_left": 13,
    "id": "SITE-001",
    "last_reviewed": "2026-08-31",
    "review_due": "2026-12-29",
@@ -6595,7 +6634,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 13,
+   "days_left": 12,
    "id": "SITE-002",
    "last_reviewed": "2026-08-30",
    "review_due": "2026-12-28",
@@ -6604,7 +6643,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 22,
+   "days_left": 21,
    "id": "E3-001",
    "last_reviewed": "2026-09-08",
    "review_due": "2027-01-06",
@@ -6613,7 +6652,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 22,
+   "days_left": 21,
    "id": "E3B-001",
    "last_reviewed": "2026-09-08",
    "review_due": "2027-01-06",
@@ -6622,7 +6661,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 24,
+   "days_left": 23,
    "id": "E6-001",
    "last_reviewed": "2026-09-10",
    "review_due": "2027-01-08",
@@ -6631,7 +6670,7 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 24,
+   "days_left": 23,
    "id": "E7B-001",
    "last_reviewed": "2026-09-10",
    "review_due": "2027-01-08",
@@ -6640,11 +6679,11 @@
   },
   {
    "consequence": "REJECT",
-   "days_left": 61,
+   "days_left": 60,
    "id": "E9-001",
    "last_reviewed": "2026-10-17",
    "review_due": "2027-02-14",
-   "support_url": "https://github.com/Cubits11/cubits11.github.io/blob/592ed515dc78acd4034a055024a64003e93d4172/experiments/e9/results/observations.jsonl",
+   "support_url": "https://github.com/Cubits11/cubits11.github.io/blob/47ed2a20ab6704b899a993f14e7bb830a8224565/experiments/e9/results/observations.jsonl",
    "type": "claim"
   },
   {
@@ -7367,5 +7406,5 @@
   }
  ],
  "schema": "repo-graph v0.1",
- "stable_digest": "20e60433ceb227205cedbe6ce34690c5f28b970b57895a79c93940927429258c"
+ "stable_digest": "d2f4a028873f178032c31e4ce34b65bb863957adab7d0d1018e56ffa396cff33"
 }

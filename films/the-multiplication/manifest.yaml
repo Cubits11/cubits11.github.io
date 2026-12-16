@@ -26,7 +26,7 @@ objects:
 evidence_commits:
 - claim: CC-001
   repo: Cubits11/cc-framework
-  commit: 167aa1ee514ee3d797ed9be2c60120d0c1db71f6
+  commit: 815912a22cb180dc924a870e306cdcd52d3fbd59
 falsifier: Any product differs from the bound independence value, or a product frame omits the assumption label.
 non_claims:
 - No measured system, deployment risk estimate, or independence test is shown.

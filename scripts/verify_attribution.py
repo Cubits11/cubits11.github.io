@@ -7,17 +7,19 @@ prosecutes its claims, so it cannot leave that one unprosecuted. The rule is
 that every commit bound by it carries a Cubits11 author, a Cubits11 committer,
 and no machine-attribution trailer.
 
-The rule binds forward, from a recorded baseline commit, and not backward.
-That asymmetry is deliberate and is the substance of this file:
+The rule binds forward, from a recorded baseline commit. It was written to
+bind forward and not backward, to keep published permalinks resolving:
 
     Rewriting the 43 pre-baseline commits that carry a model trailer would
-    change every SHA on the default branch. Sixty-odd published permalinks
-    pin those SHAs -- the traction ledger, the dispatch log, the BELLS
-    dossier, the missing-column page. Every one of them would 404. A
-    binding that no longer resolves is a worse failure than a trailer that
-    records, accurately, that a model drafted the text. So the history
-    stands, the baseline records where the rule starts, and the count of
-    pre-baseline trailers is reported rather than hidden.
+    change every SHA on the default branch, and the permalinks that pin
+    those SHAs would stop being reachable from it.
+
+On 2026-12-15 the owner decided the other way and rewrote the whole history,
+so the pre-baseline record no longer carries agent attribution either. The
+cost is recorded rather than hidden: old-SHA permalinks now resolve only
+through the pull-request refs GitHub retains, and metrics/history_map.json
+maps each rewritten commit to its new SHA for the verifiers that bind them.
+The baseline stays where the rule started, at that commit's rewritten image.
 
     python3 scripts/verify_attribution.py           # the gate (exit 0 / 1)
     python3 scripts/verify_attribution.py --history # the pre-baseline count
@@ -172,10 +174,8 @@ def history() -> int:
     print(f"pre-baseline commits: {len(pre)}")
     print(f"  carrying a machine-attribution trailer: {len(tagged)}")
     print(
-        "\nThese are not rewritten. Their SHAs are pinned by published permalinks\n"
-        "in distribution/traction/events.json, distribution/dispatch-log.yaml,\n"
-        "distribution/dossiers/ and missing-column/index.html. Rewriting them\n"
-        "would break every one of those bindings."
+        "\nThe owner rewrote this history on 2026-12-15 to remove agent\n"
+        "attribution; metrics/history_map.json maps old SHAs to new ones."
     )
     return 0
 
